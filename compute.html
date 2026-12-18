@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>算力与能源：AI 基础设施的供给约束 · AI 前沿观察 2026</title>
+<meta name="description" content="2026 年 AI 算力与能源专题：四大科技巨头 7500 亿美元资本开支、NVIDIA Vera Rubin、台积电 2nm 产能、数据中心 485 TWh 用电、并网与电力约束，以及中国昇腾 910C/950 与国产算力闭环。" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AI 前沿观察 2026" />
+<meta property="og:title" content="算力与能源：AI 基础设施的供给约束 · AI 前沿观察 2026" />
+<meta property="og:description" content="2026 年 AI 算力与能源专题：四大科技巨头 7500 亿美元资本开支、NVIDIA Vera Rubin、台积电 2nm 产能、数据中心 485 TWh 用电、并网与电力约束，以及中国昇腾 910C/950 与国产算力闭环。" />
+<meta property="og:url" content="https://37omer04nhsldgv72qz.traesite.cn/compute.html" />
+<meta property="og:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta name="twitter:title" content="算力与能源：AI 基础设施的供给约束 · AI 前沿观察 2026" />
+<meta name="twitter:description" content="2026 年 AI 算力与能源专题：四大科技巨头 7500 亿美元资本开支、NVIDIA Vera Rubin、台积电 2nm 产能、数据中心 485 TWh 用电、并网与电力约束，以及中国昇腾 910C/950 与国产算力闭环。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314161b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232049ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23f5f2ea'/%3E%3C/svg%3E" />
+<link rel="canonical" href="https://37omer04nhsldgv72qz.traesite.cn/compute.html" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="progress"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark"><span>AI</span></span>
+      <span>前沿观察<span class="brand__sub"> / 2026</span></span>
+    </a>
+    <button class="nav__toggle" aria-label="打开导航"><span></span><span></span><span></span></button>
+    <nav class="nav__links">
+      <a href="index.html">首页</a>
+      <a href="trends.html">全球趋势</a>
+      <a href="models.html">模型图谱</a>
+      <a href="coding.html">AI 编程</a>
+      <a href="industries.html">行业应用</a>
+      <details class="nav__more">
+        <summary>专题 <span class="nav__caret">▾</span></summary>
+        <div class="nav__more-menu">
+          <a href="search.html">全站搜索</a>
+          <a href="compute.html">算力与能源</a>
+          <a href="agents.html">智能体经济</a>
+          <a href="invest.html">投资与市场</a>
+          <a href="robotics.html">具身智能</a>
+          <a href="products.html">AI 产品</a>
+          <a href="incidents.html">事故档案</a>
+          <a href="governance.html">治理与合规</a>
+          <a href="timeline.html">时间线</a>
+        </div>
+      </details>
+      <a href="sources.html">数据来源</a>
+      <span class="nav__badge"><i></i>数据截至 2026.12.15</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="dark-hero">
+    <div class="dark-hero__glow"></div>
+    <div class="wrap">
+      <div class="hero__kicker">Special Report — Compute &amp; Energy</div>
+      <h1>算力的边界<br />正在变成<em>电力的边界</em>。</h1>
+      <p class="hero__lede">
+        2026 年，四大科技巨头的资本开支逼近 7500 亿美元，台积电把全年资本支出上调到 600—640 亿美元，
+        数据中心的用电量被估算到 485 TWh。芯片仍然紧缺，但真正决定扩张速度的，越来越是并网、变压器与电力合同。
+      </p>
+      <div class="pill-row" style="margin:-20px 0 36px">
+        <span class="chip chip--blue">数据截至 2026.12.15</span>
+        <span class="chip">资本开支</span>
+        <span class="chip">芯片产能</span>
+        <span class="chip">电力约束</span>
+        <span class="chip">国产算力</span>
+      </div>
+      <div class="stat-row reveal">
+        <div class="stat">
+          <div class="stat__num"><span data-count="7500" data-decimals="0">0</span><small>亿美元</small></div>
+          <div class="stat__label">微软、亚马逊、谷歌、Meta 2026 年合计资本开支</div>
+          <div class="stat__src">21 世纪经济报道 · 2026<a class="fn" href="sources.html#src-108" title="来源 108">[108]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="485" data-decimals="0">0</span><small>TWh</small></div>
+          <div class="stat__label">全球数据中心年用电量估算</div>
+          <div class="stat__src">Axis Intelligence · 2026<a class="fn" href="sources.html#src-109" title="来源 109">[109]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="640" data-decimals="0">0</span><small>亿美元</small></div>
+          <div class="stat__label">台积电 2026 年资本支出上限</div>
+          <div class="stat__src">台积电法说会 · 2026.07<a class="fn" href="sources.html#src-112" title="来源 112">[112]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="81.2" data-decimals="1">0</span><small>万张</small></div>
+          <div class="stat__label">华为昇腾 2025 年出货量，占国产 49.2%</div>
+          <div class="stat__src">界面新闻 · 2026<a class="fn" href="sources.html#src-115" title="来源 115">[115]</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 钱 -->
+    <nav class="chapter-nav" aria-label="章节导航">
+    <div class="chapter-nav__inner">
+      <a href="#money">资本</a>
+      <a href="#chips">芯片</a>
+      <a href="#power">电力</a>
+      <a href="#china">中国</a>
+      <a href="#cost">成本</a>
+      <a href="#outlook">判断</a>
+    </div>
+  </nav>
+
+<section class="section" id="money">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">01 / 资本</div>
+        <div>
+          <span class="eyebrow">Capex</span>
+          <h2>钱：一年 7500 亿美元，谁在付账</h2>
+          <p>四大巨头的资本开支在 2026 年第二季度达到 1701 亿美元，同比增长 79%<a class="fn" href="sources.html#src-109" title="来源 109">[109]</a>；全年逼近 7500 亿美元<a class="fn" href="sources.html#src-108" title="来源 108">[108]</a>。现金流承压之后，融资结构开始变化。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="reveal" data-viz>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>四大巨头季度资本开支</h3>
+              <span>十亿美元</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">2025 Q2</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="56"></div></div>
+                <span class="bar__val">95</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">2026 Q2</span>
+                <div class="bar__track"><div class="bar__fill" data-w="100"></div></div>
+                <span class="bar__val">170</span>
+              </div>
+            </div>
+            <p class="small mt-24">微软、亚马逊、Alphabet、Meta 合计，基于各公司财报。2026 年全年合计逼近 7500 亿美元，相当于每天投入约 20 亿美元。</p>
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>钱流向哪里</h3>
+              <span>结构性变化</span>
+            </div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>GPU 捕获率 52.3%</dt><dd>NVIDIA 数据中心收入 890 亿美元，相当于四大巨头同期资本开支的 52.3%，高于一年前的 43.3%。</dd></div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>从资产负债表到资本市场</dt><dd>IEA 判断，数据中心投资规模已超出公司现金流可独立支撑的范围，融资、租赁与表外结构占比上升。</dd></div>
+            <div class="ind__row"><dt>回报分化</dt><dd>广告、云与订阅先兑现，通用 Agent 与前沿研究的回报周期更长；资本开支越重，对利率与折旧假设越敏感。</dd></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3 mt-40">
+        <div class="card reveal">
+          <h3>云厂商</h3>
+          <p>把算力租给外部客户，以长约锁定需求；同时自研 ASIC 降低单位 Token 成本。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>模型公司</h3>
+          <p>以订阅与 API 收入覆盖训练与推理；前沿模型公司同时向云、芯片与数据中心延伸。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>新型云与基建基金</h3>
+          <p>以 GPU 租赁、数据中心 REITs 与项目融资参与，把算力变成可交易的基础设施资产。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 芯片 -->
+  <section class="section section--dark" id="chips">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">02 / 芯片</div>
+        <div>
+          <span class="eyebrow">Silicon</span>
+          <h2>芯片：Rubin 与 2nm 的产能竞赛</h2>
+          <p>算力供给仍受先进制程、HBM 与先进封装约束。台积电明确表示，供应紧张至少持续到 2027 年。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">NVIDIA Vera Rubin</h3>
+          <p style="color:#a6adba">2026 年 7 月发布，NVL72 机架面向智能体训练与大规模强化学习，强调每瓦性能与最低 Token 成本；较 Blackwell 训练 MoE 所需 GPU 数量降至四分之一、每 Token 推理成本降至十分之一。七款新芯片已全面投产，300 多家伙伴开始部署。</p>
+          <p class="small mt-8" style="color:#8c94a3">关键词：机架级系统 · 每瓦性能 · 推理成本</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">台积电的产能约束</h3>
+          <p style="color:#a6adba">2026 年资本支出从 520—560 亿美元上调至 600—640 亿美元，全年美元营收增速指引略高于 40%。新建晶圆厂需要 2—3 年，供应紧张预计至少延续到 2027 年。</p>
+          <p class="small mt-8" style="color:#8c94a3">关键词：2nm · CoWoS · 先进封装 · 产能爬坡</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">HBM 与先进封装</h3>
+          <p style="color:#a6adba">高带宽内存与先进封装仍是扩产瓶颈。算力不是单一芯片指标，而是「GPU + HBM + 封装 + 网络 + 电力」的系统交付能力。</p>
+          <p class="small mt-8" style="color:#8c94a3">关键词：HBM · CoWoS · NVLink · 集群利用率</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">ASIC 与自研芯片</h3>
+          <p style="color:#a6adba">云厂商用 TPU、Trainium、MTIA 等自研芯片承接内部负载，降低对单一供应商的依赖；通用 GPU 仍主导前沿训练与多租户推理。</p>
+          <p class="small mt-8" style="color:#8c94a3">关键词：TPU · Trainium · MTIA · 成本结构</p>
+        </article>
+      </div>
+
+      <div class="callout reveal">
+        「芯片决定你能买多少算力，电力决定你能开机多少算力。」
+        <cite>本刊观察</cite>
+      </div>
+
+      <div class="table-wrap reveal mt-40">
+        <table>
+          <thead>
+            <tr><th scope="col">成本项</th><th scope="col">Blackwell GB300</th><th scope="col">Vera Rubin VR200</th><th scope="col">口径来源</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>单机架价格</strong></td><td>约 400 万美元</td><td>约 780 万美元（BOM 拆解）；产业链调研接近 910 万美元</td><td>摩根士丹利 / 伯恩斯坦</td></tr>
+            <tr><td><strong>单机架功率</strong></td><td>约 130—140kW</td><td>约 190—230kW（CPX 变体约 370kW）<a class="fn" href="sources.html#src-231" title="来源 231">[231]</a></td><td>厂商规格 · 2026</td></tr>
+            <tr><td><strong>1GW 数据中心资本开支</strong></td><td>—</td><td>约 473 亿美元<a class="fn" href="sources.html#src-231" title="来源 231">[231]</a></td><td>按 VR200 NVL72 规格测算</td></tr>
+            <tr><td><strong>单位 Token 成本</strong></td><td>基准</td><td>降至约 1/10</td><td>NVIDIA 官方对比</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">机架单价近乎翻倍，但每瓦推理吞吐提升最高 10 倍——这正是「越贵越省」的逻辑：单机成本上升，单位有效产出下降更快。代价是单站点资本开支与并网容量同步抬升。</p>
+    </div>
+  </section>
+
+  <!-- 03 电力 -->
+  <section class="section section--paper2" id="power">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">03 / 电力</div>
+        <div>
+          <span class="eyebrow">Power</span>
+          <h2>电力：485 TWh 与并网排队</h2>
+          <p>数据中心的选址逻辑从「靠近用户」转向「靠近电源」。并网周期、变压器交付与燃气轮机排产，成为比 GPU 更硬的约束。</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>并网排队</h3>
+          <p>部分区域电网接入等待以年计，项目方转向自备电厂、长期购电协议与表后供电。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>设备交付</h3>
+          <p>变压器、开关柜、燃气轮机排产紧张；电力设备交付周期可能长于服务器到货周期。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>散热与 PUE</h3>
+          <p>高密度机架推动液冷从可选变必选；PUE 每下降 0.1，长期电费与可部署容量都显著改善。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap mt-40 reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">供电方案</th><th scope="col">典型周期</th><th scope="col">规模</th><th scope="col">优势</th><th scope="col">主要约束</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>电网并网</strong></td><td>2—5 年</td><td>100MW 以上</td><td>单位成本低、规模大</td><td>排队、容量不足、审批不确定</td></tr>
+            <tr><td><strong>天然气自备</strong></td><td>12—36 个月</td><td>50—500MW</td><td>部署快、可调峰、可做基荷</td><td>排放许可、燃料价格、碳约束</td></tr>
+            <tr><td><strong>燃气轮机（海外）</strong></td><td>3—4 年</td><td>100—500MW</td><td>技术成熟、效率高</td><td>订单排到 2030 年，全球产能缺口</td></tr>
+            <tr><td><strong>核电 PPA</strong></td><td>5—10 年</td><td>800MW 以上</td><td>稳定、低碳、长期锁定</td><td>存量机组有限、合同复杂</td></tr>
+            <tr><td><strong>SMR 小型堆</strong></td><td>2030 年后</td><td>单模块 ≤300MW</td><td>园区级独立供电、可模块化扩容</td><td>首堆成本、监管、时间表风险</td></tr>
+            <tr><td><strong>SOFC 燃料电池</strong></td><td>1—2 年</td><td>1—50MW</td><td>模块化、部署快、可离网</td><td>单位成本高、寿命与燃料供应</td></tr>
+            <tr><td><strong>绿电直连</strong></td><td>2—4 年</td><td>100MW 以上</td><td>绿电比例高、电价可锁定</td><td>源网荷储协调、跨区输送</td></tr>
+            <tr><td><strong>光储 / 离网</strong></td><td>1—2 年</td><td>10—100MW</td><td>绕过并网瓶颈、低碳</td><td>间歇性、储能成本、土地</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">周期为行业常见区间，具体取决于地区、电压等级与设备排产；电力合同往往比服务器采购更早锁定。海外燃机订单已排至 2030 年<a class="fn" href="sources.html#src-140" title="来源 140">[140]</a>，中国供应链的交付周期约 12—18 个月。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">机架功率与供电架构</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">平台</th><th scope="col">单机架功率</th><th scope="col">散热</th><th scope="col">供电架构</th><th scope="col">关键变化</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Blackwell</strong></td><td>约 145kW</td><td>风冷 / 液冷</td><td>传统交流 UPS</td><td>液冷从可选变为推荐</td></tr>
+            <tr><td><strong>Vera Rubin NVL72</strong></td><td>约 190—230kW</td><td>液冷</td><td>交流 + 高压直流过渡</td><td>机架级系统交付</td></tr>
+            <tr><td><strong>Rubin Ultra / Kyber</strong></td><td>约 570kW</td><td>液冷</td><td>800V HVDC</td><td>铜缆与配电结构重构</td></tr>
+            <tr><td><strong>第四代原生 800V</strong></td><td>接近 1MW</td><td>液冷 / 浸没</td><td>800V HVDC + SST</td><td>中压整流、端到端直流</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">800V 直流架构由 NVIDIA 在 2025 年提出，演进路径为「交流 UPS → 800V HVDC-SST → 中压整流器」，目的是提升效率、功率密度并简化配电。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">设备交付周期</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">设备</th><th scope="col">典型交期</th><th scope="col">瓶颈原因</th><th scope="col">对项目的影响</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>大型电力变压器</strong></td><td>2—3 年</td><td>产能、硅钢与高压测试</td><td>决定并网时间，电压越高交期越长</td></tr>
+            <tr><td><strong>配电变压器</strong></td><td>8—12 个月</td><td>订单集中、原材料</td><td>影响园区内部配电与调试</td></tr>
+            <tr><td><strong>燃气轮机</strong></td><td>海外 3—4 年；国内 12—18 个月</td><td>全球产能仅 50—60GW/年</td><td>决定自备电厂上线时间</td></tr>
+            <tr><td><strong>高压电缆 / 开关柜</strong></td><td>1—2 年</td><td>铜价、绝缘材料、排产</td><td>影响跨区送电与冗余设计</td></tr>
+            <tr><td><strong>SMR 模块</strong></td><td>2030 年后</td><td>首堆许可与供应链</td><td>适合长期基荷，不适合救急</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">核电与 SMR：谁先拿到电</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">公司</th><th scope="col">项目</th><th scope="col">规模</th><th scope="col">投运时间</th><th scope="col">路径</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Microsoft</strong></td><td>Crane Clean Energy Center</td><td>835MW</td><td>2027</td><td>重启存量核电站，最快</td></tr>
+            <tr><td><strong>Amazon</strong></td><td>X-energy Xe-100（印第安纳）</td><td>12 模块 / 960MW；长期 5GW</td><td>2030 年代</td><td>新建 SMR，分期扩容</td></tr>
+            <tr><td><strong>Meta</strong></td><td>核电长期采购</td><td>约 5.2GW</td><td>2032—2035</td><td>最大承诺、最长周期</td></tr>
+            <tr><td><strong>Google</strong></td><td>Kairos KP-FHR</td><td>未披露</td><td>2030 年代</td><td>下一代 SMR 技术</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">存量机组重启交付最快，新建 SMR 规模更大但首堆风险高；SMR 单模块通常不超过 300MW，最早 2030 年前后投运。</p>
+
+      <div class="note reveal mt-24">
+        <span class="note__ico">!</span>
+        <div><b>选址新逻辑：</b>先找电，再找地，最后才谈房价。对训练集群而言，电力可得性与电价稳定性，正在超过网络时延成为第一约束。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 中国算力 -->
+  <section class="section" id="china">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">04 / 中国</div>
+        <div>
+          <span class="eyebrow">China Compute</span>
+          <h2>国产算力：从推理替代到训练闭环</h2>
+          <p>昇腾在出货量上已居国产第一；更大的变化是，国产芯片开始承担从前沿预训练到推理的完整闭环。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="reveal">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>昇腾的节奏</h3>
+              <span>2025—2027</span>
+            </div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>910C</dt><dd>FP16 算力约 650 TFLOPS，接近 H100 的 700 TFLOPS；2025 年昇腾出货约 81.2 万张，占国产总出货 49.2%。<a class="fn" href="sources.html#src-115" title="来源 115">[115]</a></dd></div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>950PR / 950DT</dt><dd>950PR 面向推理 Prefill 与推荐，规划 2026 年一季度；950DT 面向 Decode 与训练，规划 2026 年四季度。</dd></div>
+            <div class="ind__row"><dt>960 / 970</dt><dd>华为已公布后续路线，迭代周期缩短；软件栈与集群稳定性仍是落地关键。</dd></div>
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>市场与闭环</h3>
+              <span>2026 Q1</span>
+            </div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>AI 服务器 248 亿元</dt><dd>2026 年一季度中国 AI 服务器市场规模 248 亿元，同比增长 38.2%；华为以 32.4% 份额居首。</dd></div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>8192 卡预训练</dt><dd>中国电信开源 2850 亿参数 Xing4.1-Preview，使用 8192 颗昇腾 910C 完成预训练，验证国产芯片的训练闭环。<a class="fn" href="sources.html#src-114" title="来源 114">[114]</a></dd></div>
+            <div class="ind__row"><dt>仍存的短板</dt><dd>先进制程、HBM、先进封装与集群互联仍受约束；单卡峰值之外，有效算力利用率更值得关注。</dd></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap mt-40 reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">厂商 / 产品</th><th scope="col">类型</th><th scope="col">制程 / 架构</th><th scope="col">算力 / 内存</th><th scope="col">状态</th><th scope="col">生态 / 客户</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>华为昇腾 910C</strong></td><td>训练 / 推理</td><td>自研达芬奇架构</td><td>FP16 约 650 TFLOPS</td><td>规模量产</td><td>CANN；运营商与行业客户</td></tr>
+            <tr><td><strong>华为昇腾 950PR</strong></td><td>推理 Prefill / 推荐</td><td>自研，配套 Atlas 350</td><td>未公开</td><td>2026 Q1 上市</td><td>CANN；互联网推理集群</td></tr>
+            <tr><td><strong>华为昇腾 950DT</strong></td><td>训练 / Decode</td><td>自研</td><td>未公开，算力较上代翻倍</td><td>2026 Q4 规划</td><td>CANN；训练集群</td></tr>
+            <tr><td><strong>寒武纪 MLU690</strong></td><td>训练 / 推理</td><td>双 die chiplet；中芯 N+2（5nm 级）</td><td>FP16 700+ TFLOPS；推理约 H100 的 80—90%</td><td>2026 年初量产</td><td>字节跳动、阿里、百度</td></tr>
+            <tr><td><strong>寒武纪 MLU590</strong></td><td>训练 / 推理</td><td>7nm</td><td>上一代旗舰</td><td>规模出货</td><td>字节跳动等</td></tr>
+            <tr><td><strong>海光 DCU</strong></td><td>训练 / 推理</td><td>CPU + DCU 双线；DTK 平台</td><td>未公开；已完成 400+ 模型适配</td><td>2026 H1 商用</td><td>服务器与整机生态</td></tr>
+            <tr><td><strong>摩尔线程 MTT S5000</strong></td><td>训推一体</td><td>原生 FP8 引擎</td><td>未公开</td><td>2026.04 适配 DeepSeek-V4-Flash</td><td>MUSA；FlagOS 社区</td></tr>
+            <tr><td><strong>平头哥 真武 M890</strong></td><td>训推一体</td><td>自研</td><td>未公开</td><td>2026.05 发布</td><td>阿里云内部与外部客户</td></tr>
+            <tr><td><strong>百度昆仑芯</strong></td><td>推理 / 训练</td><td>自研 XPU</td><td>未公开</td><td>规模部署</td><td>百度智能云</td></tr>
+            <tr><td><strong>燧原 / 壁仞 / 天数</strong></td><td>训练 / 推理</td><td>自研</td><td>未公开</td><td>商用推进</td><td>各自软件栈与行业方案</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">纸面算力不等于有效算力：集群互联、HBM 带宽、软件栈成熟度与利用率，决定实际训练吞吐。部分厂商未公开完整规格，以官方文档为准。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">绿色算力：政策给出的硬门槛</h3>
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>绿电不低于 80%</h3>
+          <p>2026 年 11 月，《全国一体化算力网绿色低碳高质发展指导意见》要求新建智算中心绿电使用率不低于 80%，并对国家枢纽节点设定更严格的 PUE 前置门槛。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>可再生能源占比挂钩省级权重</h3>
+          <p>算力设施可再生能源电量占比，应不低于所在省份的消纳责任权重：四川、青海、云南约 70%，甘肃超过 50%，湖北、湖南、广西超过 40%。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>绿电直连 + 增量配电网</h3>
+          <p>「东数西算」枢纽推动源网荷储一体化与绿电直供；2026 年 4 月的 AI 与能源双向赋能行动方案，进一步要求提高多元电力供给能力。</p>
+        </div>
+      </div>
+      <p class="small mt-16">绿电比例、PUE 与电价共同决定智算中心的选址与运营成本；在西部枢纽，绿电可得性可能比电价补贴更重要。</p>
+    </div>
+  </section>
+
+  <!-- 05 成本 -->
+  <section class="section section--paper2" id="cost">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">05 / 成本</div>
+        <div>
+          <span class="eyebrow">Unit Economics</span>
+          <h2>成本：训练是 capex，推理是 opex</h2>
+          <p>训练成本一次性投入、折旧多年；推理成本随用量线性增长。真正决定商业模式的，是利用率、缓存命中与每 Token 的电力成本。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">成本项</th><th scope="col">训练</th><th scope="col">推理</th><th scope="col">优化手段</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>算力</strong></td><td>大规模集群、长周期占用</td><td>随请求量线性增长</td><td>混合精度、稀疏化、批处理</td></tr>
+            <tr><td><strong>电力</strong></td><td>持续满载、PUE 敏感</td><td>波峰波谷明显</td><td>液冷、错峰、就地消纳</td></tr>
+            <tr><td><strong>内存 / HBM</strong></td><td>容量与带宽决定吞吐</td><td>KV Cache 占用显著</td><td>量化、前缀缓存、分页注意力</td></tr>
+            <tr><td><strong>网络</strong></td><td>东西向流量大</td><td>多租户隔离要求高</td><td>RDMA、拓扑优化、边缘推理</td></tr>
+            <tr><td><strong>折旧</strong></td><td>3—5 年，技术迭代风险</td><td>按实际利用率分摊</td><td>租赁、弹性调度、混合云</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3 mt-40">
+        <div class="card reveal">
+          <h3>每美元智能</h3>
+          <p>竞争指标从「峰值算力」转向「单位成本可交付的智能」；低利用率会吞掉芯片代际带来的全部优势。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>缓存即利润</h3>
+          <p>长上下文与 Agent 会话中，前缀缓存可显著降低重复计算；缓存命中率直接影响毛利率。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>电力即边际成本</h3>
+          <p>当芯片折旧固定，电价与 PUE 决定每一次推理的边际成本；这也是选址与长期 PPA 的价值。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 判断 -->
+  <section class="section" id="outlook">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">06 / 判断</div>
+        <div>
+          <span class="eyebrow">Outlook 2027</span>
+          <h2>五个判断</h2>
+        </div>
+      </div>
+
+      <div class="tl reveal">
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 约束</div>
+          <h4>电力成为第一约束</h4>
+          <p>GPU 交付改善后，并网、变压器与电力合同决定上线速度；有电的地方会出现新的算力带。</p>
+        </div>
+        <div class="tl-item" data-tone="orange">
+          <div class="tl-date">2027 · 芯片</div>
+          <h4>ASIC 份额上升，GPU 仍主导训练</h4>
+          <p>自研芯片承接内部推理与特定负载，通用 GPU 继续主导前沿训练与多租户市场。</p>
+        </div>
+        <div class="tl-item" data-tone="green">
+          <div class="tl-date">2027 · 供给</div>
+          <h4>先进制程与 HBM 紧张延续</h4>
+          <p>2nm、CoWoS 与 HBM 的扩产周期长于需求增速，供应紧张至少延续到 2027 年。</p>
+        </div>
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 中国</div>
+          <h4>国产算力从「可用」走向「好用」</h4>
+          <p>训练闭环已验证，下一步是集群稳定性、软件生态与有效算力利用率。</p>
+        </div>
+        <div class="tl-item" data-tone="orange">
+          <div class="tl-date">2027 · 商业</div>
+          <h4>算力资产金融化</h4>
+          <p>GPU 租赁、数据中心 REITs 与项目融资增多，算力像电力一样被长期合约与金融市场定价。</p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        「上一轮竞争是谁能买到更多 GPU，这一轮竞争是谁能更早拿到电。」
+        <cite>本刊观察</cite>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">AI 前沿观察 · 2026</div>
+        <p>一份独立的公开信息汇编，聚焦人工智能的技术演进、产业落地与治理议题。不构成投资建议。</p>
+        <p style="margin-top:14px"><a href="search.html" style="color:#7f9bff">全站搜索 →</a></p>
+      </div>
+      <div>
+        <h4>核心章节</h4>
+        <ul>
+          <li><a href="trends.html">全球趋势</a></li>
+          <li><a href="models.html">模型图谱</a></li>
+          <li><a href="coding.html">AI 编程</a></li>
+          <li><a href="industries.html">行业应用</a></li>
+          <li><a href="timeline.html">时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题</h4>
+        <ul>
+          <li><a href="compute.html">算力与能源</a></li>
+          <li><a href="agents.html">智能体经济</a></li>
+          <li><a href="invest.html">投资与市场</a></li>
+          <li><a href="robotics.html">具身智能</a></li>
+          <li><a href="products.html">AI 产品</a></li>
+          <li><a href="incidents.html">事故档案</a></li>
+          <li><a href="governance.html">治理与合规</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于数据</h4>
+        <ul>
+          <li><a href="sources.html">数据来源</a></li>
+          <li><a href="sources.html#method">口径与说明</a></li>
+          <li><a href="sources.html#formulas">本站推算公式</a></li>
+          <li><a href="changelog.html">更新日志</a></li>
+          <li>数据截至 2026 年 12 月 15 日</li>
+          <li>页面复核 2026 年 12 月 18 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> AI 前沿观察 · 公开资料整理</span>
+      <span>Models · Compute · Agents · Coding · Industries · Governance</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

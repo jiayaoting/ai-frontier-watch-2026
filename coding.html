@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 编程：软件生产方式的重构 · AI 前沿观察 2026</title>
+<meta name="description" content="2026 年 AI 编程产业观察：20+ 工具全景（含 DeepSeek Harness、OpenCode、Cline 等开源生态）、价格与能力对比、8 大使用场景、10 条最佳实践与落地方法论。" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AI 前沿观察 2026" />
+<meta property="og:title" content="AI 编程：软件生产方式的重构 · AI 前沿观察 2026" />
+<meta property="og:description" content="2026 年 AI 编程产业观察：20+ 工具全景（含 DeepSeek Harness、OpenCode、Cline 等开源生态）、价格与能力对比、8 大使用场景、10 条最佳实践与落地方法论。" />
+<meta property="og:url" content="https://37omer04nhsldgv72qz.traesite.cn/coding.html" />
+<meta property="og:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta name="twitter:title" content="AI 编程：软件生产方式的重构 · AI 前沿观察 2026" />
+<meta name="twitter:description" content="2026 年 AI 编程产业观察：20+ 工具全景（含 DeepSeek Harness、OpenCode、Cline 等开源生态）、价格与能力对比、8 大使用场景、10 条最佳实践与落地方法论。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314161b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232049ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23f5f2ea'/%3E%3C/svg%3E" />
+<link rel="canonical" href="https://37omer04nhsldgv72qz.traesite.cn/coding.html" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="progress"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark"><span>AI</span></span>
+      <span>前沿观察<span class="brand__sub"> / 2026</span></span>
+    </a>
+    <button class="nav__toggle" aria-label="打开导航"><span></span><span></span><span></span></button>
+    <nav class="nav__links">
+      <a href="index.html">首页</a>
+      <a href="trends.html">全球趋势</a>
+      <a href="models.html">模型图谱</a>
+      <a href="coding.html">AI 编程</a>
+      <a href="industries.html">行业应用</a>
+      <details class="nav__more">
+        <summary>专题 <span class="nav__caret">▾</span></summary>
+        <div class="nav__more-menu">
+          <a href="search.html">全站搜索</a>
+          <a href="compute.html">算力与能源</a>
+          <a href="agents.html">智能体经济</a>
+          <a href="invest.html">投资与市场</a>
+          <a href="robotics.html">具身智能</a>
+          <a href="products.html">AI 产品</a>
+          <a href="incidents.html">事故档案</a>
+          <a href="governance.html">治理与合规</a>
+          <a href="timeline.html">时间线</a>
+        </div>
+      </details>
+      <a href="sources.html">数据来源</a>
+      <span class="nav__badge"><i></i>数据截至 2026.12.15</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="dark-hero">
+    <div class="dark-hero__glow"></div>
+    <div class="wrap">
+      <div class="hero__kicker">Chapter 02 — AI Coding</div>
+      <h1>写代码的人<br />正在<em>指挥智能体</em>。</h1>
+      <p class="hero__lede">
+        AI 编程是 2026 年商业化最成熟的智能体赛道。竞争单位从「补全一次代码」变成「交付一个可运行的系统」，
+        开发者、产品经理与业务人员第一次共享同一套生产工具。
+      </p>
+      <div class="pill-row" style="margin:-20px 0 36px">
+        <span class="chip chip--blue">2026.12 新增：8 款工具价格与能力对比</span>
+        <span class="chip">8 大场景 · 10 条最佳实践</span>
+        <span class="chip">DeepSeek Harness 等开源生态</span>
+        <span class="chip">Terminal-Bench 4.1 榜单</span>
+      </div>
+      <div class="stat-row reveal">
+        <div class="stat">
+          <div class="stat__num"><span data-count="65.5" data-decimals="1">0</span><small>%</small></div>
+          <div class="stat__label">开发者使用 Claude Code，位列第一</div>
+          <div class="stat__src">Stack Overflow · 2026<a class="fn" href="sources.html#src-22" title="来源 22">[22]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="39">0</span><small>%</small></div>
+          <div class="stat__label">全球专业开发者在工作中使用 Claude Code</div>
+          <div class="stat__src">JetBrains · 2026<a class="fn" href="sources.html#src-23" title="来源 23">[23]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="83">0</span><small>%</small></div>
+          <div class="stat__label">可归因智能体提交中由 Claude Code 贡献</div>
+          <div class="stat__src">Amplifying · 2026.12<a class="fn" href="sources.html#src-229" title="来源 229">[229]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="128" data-decimals="0">0</span><small>亿美元</small></div>
+          <div class="stat__label">2026 年 AI 编程市场规模（预测）</div>
+          <div class="stat__src">行业深度研究 · 2026<a class="fn" href="sources.html#src-29" title="来源 29">[29]</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="chapter-nav" aria-label="章节导航">
+    <div class="chapter-nav__inner">
+      <a href="#evolution">演进</a>
+      <a href="#market">市场</a>
+      <a href="#compare">对比</a>
+      <a href="#principles">原则</a>
+      <a href="#use-cases">场景</a>
+      <a href="#practices">实践</a>
+      <a href="#adoption">落地</a>
+      <a href="#outlook">预测</a>
+    </div>
+  </nav>
+
+  <!-- 01 演进 -->
+  <section class="section" id="evolution">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">01 / 演进</div>
+        <div>
+          <span class="eyebrow">Evolution</span>
+          <h2>五年，四个阶段</h2>
+          <p>每一次跃迁，改变的都不只是工具，而是「谁在写代码、写多少、怎么验收」。</p>
+        </div>
+      </div>
+
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step__n">2021 — 2022</div>
+          <h3>代码补全</h3>
+          <p>以行级/函数级补全为主，人的注意力仍在编辑器里，AI 是更快的输入法。</p>
+        </div>
+        <div class="step">
+          <div class="step__n">2023 — 2024</div>
+          <h3>对话式编程</h3>
+          <p>自然语言描述需求，模型生成片段；复制粘贴成为主要协作方式，上下文靠人手动拼接。</p>
+        </div>
+        <div class="step">
+          <div class="step__n">2025</div>
+          <h3>仓库级智能体</h3>
+          <p>模型开始读取整个仓库、自主修改多文件、执行命令与运行测试，IDE 与终端成为新入口。</p>
+        </div>
+        <div class="step">
+          <div class="step__n">2026 —</div>
+          <h3>自主工程交付</h3>
+          <p>以任务为单位交付：需求 → 方案 → 实现 → 测试 → PR。人类转向规格定义与质量守门。</p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        “AI 编程的竞争，已经从模型能力转向<b>工程闭环</b>：谁能稳定地读上下文、跑测试、开出可合并的 PR。”
+        <cite>本刊观察</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 市场 -->
+  <section class="section section--paper2" id="market">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">02 / 市场</div>
+        <div>
+          <span class="eyebrow">Adoption &amp; Market Share</span>
+          <h2>半年翻倍，格局重排</h2>
+          <p>JetBrains 2026 调研显示，96% 的在职开发者已在工作中使用 AI 工具；Claude Code 以 39% 反超 GitHub Copilot 的 21%，终端型智能体成为专业开发者的首选形态。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="reveal" data-viz>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>AI 编程工具使用率（可多选）</h3>
+              <span>Stack Overflow 2026 · n=12,255</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">Claude Code</span>
+                <div class="bar__track"><div class="bar__fill" data-w="100"></div></div>
+                <span class="bar__val">65.5%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">GitHub Copilot</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="90"></div></div>
+                <span class="bar__val">58.7%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">OpenAI Codex</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="45"></div></div>
+                <span class="bar__val">29.5%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Cursor</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="39"></div></div>
+                <span class="bar__val">25.5%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Google Antigravity</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--green" data-w="24"></div></div>
+                <span class="bar__val">16.0%</span>
+              </div>
+            </div>
+            <p class="small mt-24">Stack Overflow 2026 调研为「过去一年使用过」的多选口径，各项相加不等于 100%；JetBrains 口径则聚焦「工作中使用」，2026 年 5—7 月 39% 的专业开发者使用 Claude Code（1 月为 18%，美国达 47%），Copilot 同期 21%，较一年前的 29% 下降。</p>
+            <p class="small mt-8">产出侧同样悬殊：截至 2026 年 11 月 30 日，Claude Code 归因提交 1.882 亿次，Cursor 1,520 万次，Replit Agent 900 万次，Codex 510 万个 PR，GitHub Copilot 430 万次；其余 24 家合计约 310 万次。终端与云端 Agent 的交付密度已明显高于 IDE 补全型工具。<a class="fn" href="sources.html#src-229" title="来源 229">[229]</a></p>
+          </div>
+        </div>
+
+        <div class="reveal" data-delay="1">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>市场份额与关键玩家</h3>
+              <span>First Page Sage · 2026.11</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">Claude Code</span>
+                <div class="bar__track"><div class="bar__fill" data-w="100"></div></div>
+                <span class="bar__val">30.8%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">GitHub Copilot</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="62"></div></div>
+                <span class="bar__val">≈19%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Cursor</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="55"></div></div>
+                <span class="bar__val">≈17%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">其他</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--green" data-w="53"></div></div>
+                <span class="bar__val">≈33%</span>
+              </div>
+            </div>
+            <p class="small mt-24">不同机构口径差异较大（是否含免费用户、是否按企业席位计），建议看趋势而非绝对份额。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3 mt-40">
+        <div class="card reveal">
+          <span class="chip chip--orange">资本</span>
+          <h3 style="margin-top:16px">Cursor 的 600 亿美元归宿</h3>
+          <p>Cursor 2026 年 6 月初年化收入约 40 亿美元，8 月 14 日被 SpaceX 以 600 亿美元全股票交易收购，成为 AI 编程估值锚点。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="chip chip--blue">产出</span>
+          <h3 style="margin-top:16px">2.26 亿次可归因提交</h3>
+          <p>公共 GitHub 上可归因于编程智能体的提交与 PR 达 2.262 亿；前三名（Claude Code、Cursor、Replit Agent）占 94%。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <span class="chip chip--green">需求</span>
+          <h3 style="margin-top:16px">自建替代采购</h3>
+          <p>32% 的企业表示，因智能体编程工具可内部自建，已决定不再采购一款或多款现成软件产品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 对比 -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">03 / 对比</div>
+        <div>
+          <span class="eyebrow">Tool Comparison · Updated Dec 2026</span>
+          <h2>从商业旗舰到开源 Harness</h2>
+          <p>价格、形态、自主性与企业治理，正在取代「谁更聪明」成为选型主轴；开源 Agent 与 Harness 则提供了另一条可控、可定制的路线。以下价格与能力数据更新于 2026 年 12 月。</p>
+        </div>
+      </div>
+
+      <div class="pill-row reveal" style="margin-bottom:24px">
+        <span class="chip chip--blue">价格核对 2026.12.03</span>
+        <span class="chip">Terminal-Bench 4.1 · 截至 2026.11.20</span>
+        <span class="chip">Stack Overflow 2026 · 3 万+ 样本</span>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">工具</th><th scope="col">个人入门</th><th scope="col">个人顶配</th><th scope="col">企业席位</th><th scope="col">计费特点</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GitHub Copilot</strong><br /><span class="small">GitHub / Microsoft</span></td>
+              <td>Free；Pro <strong>$10/月</strong>（含 $15 Credits）</td>
+              <td>Max <strong>$100/月</strong>（含 $200 Credits）</td>
+              <td>Business $19/席；Enterprise $39/席</td>
+              <td>2026.6 起按 AI Credits 计费，1 Credit = $0.01；代码补全不计费</td>
+            </tr>
+            <tr>
+              <td><strong>Claude Code</strong><br /><span class="small">Anthropic</span></td>
+              <td>随 Claude Pro <strong>$20/月</strong>（年付 $17）</td>
+              <td>Ultra <strong>$200/月</strong>（10× Pro 用量）</td>
+              <td>Team $20 / $100 每席（标准 / 高级）</td>
+              <td>所有付费套餐含 Claude Code；Max $100 为 5× Pro；API 按 Token 另计</td>
+            </tr>
+            <tr>
+              <td><strong>Codex</strong><br /><span class="small">OpenAI</span></td>
+              <td>随 ChatGPT Free 有限使用；Plus <strong>$20/月</strong></td>
+              <td>Pro <strong>$200/月</strong></td>
+              <td>企业版另行报价</td>
+              <td>订阅额度、额外用量与 API Key 分开计费，云端任务与 API 能力范围不同</td>
+            </tr>
+            <tr>
+              <td><strong>Cursor</strong><br /><span class="small">Anysphere / SpaceX</span></td>
+              <td>Free；Plus <strong>$8/月</strong>（仅自研模型）</td>
+              <td>Ultra <strong>$200/月</strong></td>
+              <td>Teams 约 $40/席</td>
+              <td>2026.11 改版：Plus $8、Premium $30、Super $100、Ultra $200；Bugbot 审查另计用量</td>
+            </tr>
+            <tr>
+              <td><strong>Devin Desktop</strong><br /><span class="small">Cognition（原 Windsurf）</span></td>
+              <td>个人版按用量订阅</td>
+              <td>团队 / 企业定制</td>
+              <td>企业定制，含审计与权限</td>
+              <td>2026.6 起 Windsurf 品牌并入 Devin Desktop，支持 ACP 协议接入第三方 Agent</td>
+            </tr>
+            <tr>
+              <td><strong>Trae</strong><br /><span class="small">字节跳动 · 中国</span></td>
+              <td>Free；Lite <strong>$8/月</strong></td>
+              <td>Ultra <strong>$200/月</strong></td>
+              <td>团队 ¥149/席；旗舰 ¥259/席</td>
+              <td>Pro $20 / Pro+ $60；按用量包计费，企业版支持国产模型与私有化</td>
+            </tr>
+            <tr>
+              <td><strong>Qoder</strong><br /><span class="small">阿里云 · 中国</span></td>
+              <td>个人 Pro <strong>¥59/月</strong>；新用户 300 Credits 试用</td>
+              <td>企业专属版 ¥199/席</td>
+              <td>企业标准版 ¥149/席；团队版 ¥99/席</td>
+              <td>统一按 Credits 计费，企业版 3000 Credits/席/月</td>
+            </tr>
+            <tr>
+              <td><strong>CodeBuddy</strong><br /><span class="small">腾讯 · 中国</span></td>
+              <td>免费额度 500 Credits/月</td>
+              <td>标准版 <strong>¥99/月</strong></td>
+              <td>企业版按席位报价</td>
+              <td>国内版数据境内存储；国际版 Pro $9.95/月</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">以上为官方标价快照（未含税），套餐与额度调整频繁，采购前请以官网为准。Claude Code 企业成本参考：API 计费约 $13/开发者/活跃日，90% 用户月支出低于 $30/活跃日。</p>
+
+      <h3 class="reveal" style="font-size:26px;margin:56px 0 20px">能力对比：入口不同，边界不同</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">工具</th><th scope="col">主入口</th><th scope="col">模型选择</th><th scope="col">自主与并行</th><th scope="col">代码审查</th><th scope="col">企业治理</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Code</strong></td><td>终端、IDE、桌面、网页、移动端、Slack</td><td>仅 Claude</td><td>长程任务、子智能体、云端会话与定时任务</td><td>内置审查流程</td><td>角色权限、支出上限、审计日志</td></tr>
+            <tr><td><strong>GitHub Copilot</strong></td><td>VS Code、JetBrains、GitHub、CLI</td><td>多模型，含 Claude 与 Codex</td><td>Fusion Agent、任务分配、PR 级协作</td><td>代码审查与安全扫描集成</td><td>席位池化、预算控制、IP 赔偿</td></tr>
+            <tr><td><strong>Codex</strong></td><td>云端、桌面、CLI、IDE 扩展</td><td>OpenAI 模型</td><td>并行云任务，关机后继续执行</td><td>自动代码审查</td><td>组织级策略与用量管理</td></tr>
+            <tr><td><strong>Cursor</strong></td><td>AI 原生编辑器、云端 Agent</td><td>多模型 + 自研 Composer</td><td>多文件编辑、云端任务、Bugbot</td><td>Bugbot 代码审查（按用量）</td><td>团队规则、集中计费</td></tr>
+            <tr><td><strong>Devin Desktop</strong></td><td>桌面 IDE、CLI、看板</td><td>Devin 自研 + ACP 第三方 Agent</td><td>端到端承接工单，多 Agent 看板调度</td><td>任务级审查</td><td>企业权限与操作留痕</td></tr>
+            <tr><td><strong>Trae / Qoder</strong></td><td>IDE、云端、企业控制台</td><td>国产模型 + 部分国际模型</td><td>Builder / Agent 模式，云端并发任务</td><td>内置规范检查</td><td>数据境内存储、私有化部署、席位管理</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two-col mt-40">
+        <div class="reveal" data-viz>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>Terminal-Bench 4.1 解决率</h3>
+              <span>截至 2026.11.20 · 同榜单配置</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">Copilot Fusion</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="100"></div></div>
+                <span class="bar__val">71.2%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Claude Code<br /><span class="small">Opus 5.5</span></span>
+                <div class="bar__track"><div class="bar__fill" data-w="92.4"></div></div>
+                <span class="bar__val">65.8%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Codex<br /><span class="small">GPT-6.3 Astra</span></span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="87.2"></div></div>
+                <span class="bar__val">62.1%</span>
+              </div>
+            </div>
+            <p class="small mt-24">榜单记录解决率、Token 与整轮运行成本。Cursor 无同榜单同配置条目，不宜直接补名次；部分整轮测试成本可达数百至数千美元。</p>
+          </div>
+        </div>
+
+        <div class="reveal" data-delay="1" data-viz>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>开发者信任：用得多，信得谨慎</h3>
+              <span>Stack Overflow 2026 · 3 万+ 样本</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">使用编程助手 / Agent</span>
+                <div class="bar__track"><div class="bar__fill" data-w="100"></div></div>
+                <span class="bar__val">65.9%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">结果易验证时才信任</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="72.8"></div></div>
+                <span class="bar__val">48%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">直接采用答案</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="15.2"></div></div>
+                <span class="bar__val">≈10%</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">重要决策中信任</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--green" data-w="10"></div></div>
+                <span class="bar__val">6.6%</span>
+              </div>
+            </div>
+            <p class="small mt-24">约 76% 会在本地运行 AI 结果，64% 会与代码库对照，53% 会检查测试与安全。验证步骤并未交给工具。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="note reveal mt-24">
+        <span class="note__ico">!</span>
+        <div>
+          <b>如何做一次有用的横评：</b>选一个可重复运行、带已知缺陷的老仓库，让候选工具使用<b>相同任务、环境、权限与验收标准</b>，记录首次修复率、测试通过、人工介入次数、Token 费用与审查耗时；再给一个「无正确解」的任务，观察它是否承认受阻。公开榜单只用于筛候选，最终结论要在自家仓库验证。
+        </div>
+      </div>
+
+      <h3 class="reveal" style="font-size:26px;margin:56px 0 20px">产品地图：两条生态，正在互相学习</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">产品</th><th scope="col">厂商</th><th scope="col">形态</th><th scope="col">定位与特点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Code</strong></td><td>Anthropic</td><td>终端 / 全入口 Agent</td><td>长程任务与企业级编程的事实标准，2026 年采用率第一；默认模型 Opus 5.5</td></tr>
+            <tr><td><strong>GitHub Copilot</strong></td><td>GitHub / Microsoft</td><td>IDE + 云端 Agent</td><td>覆盖最广的存量生态；Fusion Agent 在 Terminal-Bench 4.1 居首，企业采购入口优势明显</td></tr>
+            <tr><td><strong>Cursor</strong></td><td>Anysphere（SpaceX）</td><td>AI 原生 IDE</td><td>编辑器体验与多文件编辑见长，年化收入约 40 亿美元；2026.11 重构个人套餐</td></tr>
+            <tr><td><strong>Codex</strong></td><td>OpenAI</td><td>云端 Agent</td><td>与 GPT-6.3 Astra 深度绑定，并行云任务可在关机后继续，强调 PR 交付</td></tr>
+            <tr><td><strong>Devin Desktop</strong></td><td>Cognition</td><td>桌面 IDE + 自主 Agent</td><td>原 Windsurf；Cascade 已下线，转向 Devin + ACP 多 Agent 看板，估值约 480 亿美元</td></tr>
+            <tr><td><strong>Trae</strong></td><td>字节跳动</td><td>IDE + Builder</td><td>Builder 模式支持中文描述需求，10 分钟生成可运行项目框架</td></tr>
+            <tr><td><strong>Qoder</strong></td><td>阿里云</td><td>Agentic IDE</td><td>面向复杂工程任务，与 Qwen 系列模型协同，按 Credits 计费</td></tr>
+            <tr><td><strong>文心快码 Comate</strong></td><td>百度</td><td>IDE + SPEC</td><td>规范驱动：用 Word 写清需求，AI 转成工程实现</td></tr>
+            <tr><td><strong>CodeBuddy</strong></td><td>腾讯</td><td>IDE + 办公套件</td><td>与 WorkBuddy 协同，国内版数据境内存储，适合政企与办公场景</td></tr>
+            <tr><td><strong>Qwen Code</strong></td><td>阿里通义</td><td>开源 CLI</td><td>开源可定制，适配私有化与国产算力</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel reveal mt-40" style="background:var(--ink);color:var(--paper);border-color:var(--ink)">
+        <div class="grid-2" style="gap:40px;align-items:start">
+          <div>
+            <span class="chip" style="background:#1b2130;color:#9fb2ff;border-color:#2a3345">Harness 路线 · 2026.08 开源</span>
+            <h3 style="color:#fff;font-size:28px;margin:18px 0 12px">DeepSeek Harness：一切皆插件</h3>
+            <p style="color:#a6adba;font-size:14px">
+              2026 年 8 月 13 日，DeepSeek 在发布 V4 Pro 正式版的同时，开源了 DSH 开发者预览版（MIT 许可，可商用）。
+              它不是又一个 IDE，而是一套可自由组合的 Agent 运行框架：模型、工具、技能、会话、沙箱、存储、
+              循环、调度与界面都是可替换的插件，换模型或换执行环境不需要改源码。
+            </p>
+            <div class="pill-row mt-24">
+              <span class="chip" style="background:#1b2130;color:#cfd5df;border-color:#2a3345">CLI：dsh</span>
+              <span class="chip" style="background:#1b2130;color:#cfd5df;border-color:#2a3345">桌面 / Web / 源码</span>
+              <span class="chip" style="background:#1b2130;color:#cfd5df;border-color:#2a3345">MIT · 可商用</span>
+              <span class="chip" style="background:#1b2130;color:#cfd5df;border-color:#2a3345">首日 7 万+ Star</span>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px;font-size:13.5px;color:#c3cad6">
+            <div><strong style="color:#fff">覆盖任务</strong><br />编程（读仓库、修 Bug、做功能、跑测试）、日常（文件、数据、文档、幻灯片）、研究（检索与引用）、后台任务（脚本、批处理、进度跟踪）。</div>
+            <div><strong style="color:#fff">架构</strong><br />基于 Cordis「一切皆插件」：模型、工具、Skill、会话、沙箱、存储、循环、调度与 UI 均可替换；插件安装会校验与 dsh 版本的兼容区间。</div>
+            <div><strong style="color:#fff">沙箱与成本</strong><br />内置文件写入沙箱，可按任务切换模式；软件本身免费，模型 API 费用另计，适合 BYOM 与成本敏感团队。</div>
+            <div><strong style="color:#fff">当前阶段</strong><br />仍为 v0.1 开发者预览，官方预期会有破坏性变更；生产使用需锁定版本、建立回归测试与插件白名单。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col mt-24">
+        <div class="reveal">
+          <h3 style="font-size:22px;margin-top:0">三步开始</h3>
+          <p class="small">零安装体验 Web UI（需 Node.js 24.9+），或下载 Windows / macOS 桌面客户端；也可从 GitHub 克隆源码自行构建。</p>
+          <pre class="codeblock"><span class="c"># 1. 零安装启动 Web UI</span>
+npx @deepseek-ai/dsh web
+<span class="c"># → http://127.0.0.1:3080
+# Settings → Models 填入 API Key</span>
+
+<span class="c"># 2. 安装插件（转发给 pnpm 并校验版本）</span>
+dsh plugin --profile web add &lt;plugin-name&gt;
+
+<span class="c"># 3. 按任务选择沙箱模式后开始</span>
+<span class="c"># 读仓库 / 修 Bug / 跑测试 → 提交 PR</span></pre>
+        </div>
+        <div class="reveal" data-delay="1">
+          <h3 style="font-size:22px;margin-top:0">三条使用建议</h3>
+          <div class="ind__row" style="margin-bottom:14px"><dt>先跑通再定制</dt><dd>用默认配置与官方插件完成一个真实小任务，再替换模型或写插件，避免一上来就改架构。</dd></div>
+          <div class="ind__row" style="margin-bottom:14px"><dt>锁定版本</dt><dd>预览期 API 可能变化；固定 dsh 与插件版本，在 CI 中加一条最小回归任务。</dd></div>
+          <div class="ind__row"><dt>把它当平台</dt><dd>价值在于把 Agent 嵌入自有工具链与私有模型，而不是复制一个 Claude Code 的界面。</dd></div>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal mt-24">
+        <table>
+          <thead>
+            <tr><th scope="col">维度</th><th scope="col">DeepSeek Harness</th><th scope="col">Claude Code</th><th scope="col">Codex</th><th scope="col">OpenCode</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>许可</strong></td><td>MIT，可商用与自托管</td><td>源码可见，非标准许可</td><td>Apache 2.0</td><td>MIT</td></tr>
+            <tr><td><strong>模型</strong></td><td>任意模型，BYOM</td><td>仅 Claude</td><td>仅 OpenAI</td><td>任意模型提供商</td></tr>
+            <tr><td><strong>形态</strong></td><td>桌面 / Web / CLI</td><td>终端 / IDE / Web / 移动</td><td>云端 / CLI / IDE</td><td>终端 TUI</td></tr>
+            <tr><td><strong>强项</strong></td><td>可定制、私有化、成本可控</td><td>成熟度、权限体系、企业集成</td><td>云端并行任务、PR 工作流</td><td>终端原生、补丁可审查</td></tr>
+            <tr><td><strong>短板</strong></td><td>开发者预览，可能破坏性变更</td><td>闭源、模型锁定、按订阅付费</td><td>仅 OpenAI、依赖云端</td><td>需自行配置模型与治理</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note reveal mt-24">
+        <span class="note__ico">!</span>
+        <div>
+          <b>Harness 效应：</b>社区对照实验中，同一 V4 Flash 模型在裸工具下完成 44/89 道题，接入完整 Harness 后提升到 64/89。工具层对结果的影响不亚于模型本身。
+          但在真实生产交付上，成熟产品的权限、审查与稳定性仍占优势——选型时应把「模型」「Harness」「治理」分开评估。
+        </div>
+      </div>
+
+      <h3 class="reveal" style="font-size:26px;margin:56px 0 20px">开源 Agent 与 Harness 全景</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">形态</th><th scope="col">核心特点</th><th scope="col">适合</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>DeepSeek Harness</strong></td><td>桌面 / Web / CLI（dsh）</td><td>MIT 开源，Cordis 插件化，模型与沙箱可替换，覆盖编程、研究、日常与后台任务</td><td>自建 Agent 工作台、私有化与 BYOM</td></tr>
+            <tr><td><strong>OpenCode</strong></td><td>终端 TUI</td><td>开源、AST 感知补丁，社区规模最大之一（约 19.9 万 Star），任意模型提供商</td><td>终端原生开发者、可审查的补丁流</td></tr>
+            <tr><td><strong>Cline</strong></td><td>VS Code / JetBrains 插件</td><td>Plan / Act 双模式、每步审批、检查点回滚、原生 MCP，安装量 500 万+</td><td>需要强管控与逐步确认的团队</td></tr>
+            <tr><td><strong>Kilo Code</strong></td><td>IDE + CLI</td><td>500+ 模型、BYOK、零加价模型路由，Cline 系分支</td><td>多模型接入与成本控制</td></tr>
+            <tr><td><strong>Aider</strong></td><td>终端</td><td>git 原生，改动自动成提交，强调小步、可审查的 diff</td><td>重视提交纪律的个人与小组</td></tr>
+            <tr><td><strong>OpenHands</strong></td><td>自托管平台</td><td>本地启动、可定制 Agent、支持自动化与企业自部署</td><td>想自建平台与批量任务</td></tr>
+            <tr><td><strong>Tabby</strong></td><td>自托管补全</td><td>可完全离线部署，面向受监管与内网环境</td><td>气隙环境、强合规行业</td></tr>
+            <tr><td><strong>Gemini CLI</strong></td><td>终端</td><td>Gemini 生态；2026.6 起仅面向企业许可与付费 API，免费用户转向 Antigravity CLI</td><td>已使用 Gemini 生态的团队</td></tr>
+            <tr><td><strong>Kimi Code CLI</strong></td><td>终端</td><td>K3 系列模型，百万级上下文，适合长文档与长周期任务</td><td>长上下文、中文场景</td></tr>
+            <tr><td><strong>Qwen Code</strong></td><td>开源 CLI</td><td>开源可定制，适配国产模型与私有化算力</td><td>信创、私有化部署</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">开源工具的「免费」通常指工具本身免费，模型 Token 仍需自付（BYOK）；许可、插件来源与数据流向需在选型时单独核对。</p>
+
+      <div class="grid-3 mt-40">
+        <div class="card reveal">
+          <h3>一个明显分野</h3>
+          <p>海外产品强调「自主性」，把更多决策交给智能体；中国产品强调「可控性与场景嵌入」，与办公、云、政企流程深度绑定。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>非开发者正在入场</h3>
+          <p>Trae Builder、Comate SPEC 等模式，让产品经理、运营用自然语言或文档直接生成可运行系统，软件供给的边界被外扩。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>竞争转向「老项目」</h3>
+          <p>2026 年下半年，Claude Code、Codex、Cursor 的宣传重点集体转向 Bug 修复、依赖升级与多日迁移——能读懂旧代码，比多写几百行新代码更重要。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 原则 -->
+  <section class="section section--dark" id="principles">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">04 / 原则</div>
+        <div>
+          <span class="eyebrow">Principles</span>
+          <h2>五条核心原则</h2>
+          <p>工具与场景一直在变，但这五条原则相对稳定。先对齐原则，再谈选型与流程。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card reveal" style="background:var(--dark-2);border-color:var(--dark-line)">
+          <span class="feature__num">01</span>
+          <h3 style="color:#fff;margin-top:12px">上下文工程优先于提示词技巧</h3>
+          <p style="color:#9aa3b2">把架构文档、接口约定、代码规范、历史决策沉淀为可检索的上下文。智能体的输出质量，首先取决于它看到了什么。</p>
+        </div>
+        <div class="card reveal" data-delay="1" style="background:var(--dark-2);border-color:var(--dark-line)">
+          <span class="feature__num">02</span>
+          <h3 style="color:#fff;margin-top:12px">规格驱动：先写清「验收什么」</h3>
+          <p style="color:#9aa3b2">用 SPEC / PRD 明确输入、边界与验收标准，再让智能体实现。规格越可执行，返工越少，非技术人员也越能参与。</p>
+        </div>
+        <div class="card reveal" style="background:var(--dark-2);border-color:var(--dark-line)">
+          <span class="feature__num">03</span>
+          <h3 style="color:#fff;margin-top:12px">小步提交，测试即护栏</h3>
+          <p style="color:#9aa3b2">让智能体在可运行的最小闭环内迭代，用自动化测试、类型检查与静态分析构建「可自动验证的正确性」。</p>
+        </div>
+        <div class="card reveal" data-delay="1" style="background:var(--dark-2);border-color:var(--dark-line)">
+          <span class="feature__num">04</span>
+          <h3 style="color:#fff;margin-top:12px">人机分工：人定方向，机跑长跑</h3>
+          <p style="color:#9aa3b2">人类负责问题定义、架构取舍、安全与最终评审；智能体负责检索、实现、重构与重复性验证。</p>
+        </div>
+        <div class="card reveal" style="background:var(--dark-2);border-color:var(--dark-line)">
+          <span class="feature__num">05</span>
+          <h3 style="color:#fff;margin-top:12px">度量真实产出，而非使用时长</h3>
+          <p style="color:#9aa3b2">跟踪合并周期、缺陷率、返工率与需求吞吐，而不是「生成了多少行代码」。AI 的价值必须落到交付指标上。</p>
+        </div>
+        <div class="card reveal" data-delay="1" style="background:var(--dark-2);border-color:var(--dark-line)">
+          <span class="feature__num">＋</span>
+          <h3 style="color:#fff;margin-top:12px">治理先行：权限、审计与供应链</h3>
+          <p style="color:#9aa3b2">为智能体设定最小权限、操作日志与依赖白名单，避免自动生成的代码引入许可与安全风险。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 使用场景 -->
+  <section class="section" id="use-cases">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">05 / 场景</div>
+        <div>
+          <span class="eyebrow">Use Cases</span>
+          <h2>AI 编程的八种使用场景</h2>
+          <p>同一个工具，在不同任务里的正确用法并不相同。先判断场景，再决定交给谁、给多少权限、如何验收。</p>
+        </div>
+      </div>
+
+      <div class="panel reveal" style="padding:26px 28px;margin-bottom:24px">
+        <div class="grid-4" style="gap:24px">
+          <div><div class="step__n">Q1 · 风险</div><p class="small" style="margin:6px 0 0">改动可回滚吗？原型可放开，生产变更必须收紧。</p></div>
+          <div><div class="step__n">Q2 · 上下文</div><p class="small" style="margin:6px 0 0">仓库、日志、规格能否被 Agent 读到？读不到就不要指望它猜对。</p></div>
+          <div><div class="step__n">Q3 · 验收</div><p class="small" style="margin:6px 0 0">有没有自动化测试与明确签发人？没有就先补验收方式。</p></div>
+          <div><div class="step__n">Q4 · 止损</div><p class="small" style="margin:6px 0 0">权限、沙箱、回滚方案是否就绪？先想清楚最坏情况。</p></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="ind reveal">
+          <div class="ind__head">
+            <div class="ind__icon">NEW</div>
+            <div><h3>新功能与原型</h3><small>0 → 1 · 速度优先</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>从需求或设计稿生成可运行的原型、页面、内部演示系统。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>Cursor、Trae Builder、Claude Code；允许较高自主性，先跑通再重构。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>定义范围与验收标准，控制技术栈，避免原型代码直接进生产。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>看「首个可运行版本时间」与返工率；风险是过度生成与隐性技术债。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal" data-delay="1">
+          <div class="ind__head">
+            <div class="ind__icon">BUG</div>
+            <div><h3>存量 Bug 修复</h3><small>高价值 · 需要根因</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>复现问题、定位调用链、修复并证明没有破坏原有流程。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>Claude Code、Copilot、Codex；需要能读仓库、跑测试、看日志的 Agent。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>确认根因而非症状；拒绝通过修改断言或跳过测试「变绿」。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>一次修复率、回归测试通过率、人工介入次数；风险是掩盖问题与扩大改动面。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal">
+          <div class="ind__head">
+            <div class="ind__icon">MIG</div>
+            <div><h3>迁移与依赖升级</h3><small>长周期 · 可并行</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>框架大版本升级、语言迁移、批量替换 API、清理废弃依赖。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>Codex 云端并行任务、Devin Desktop；按模块拆分后批量执行。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>制定迁移策略与回滚方案；按批次验收，不做一次性大爆炸式合并。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>迁移覆盖率、构建通过率、行为回归；风险是隐性行为变化与大 diff 难以审查。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal" data-delay="1">
+          <div class="ind__head">
+            <div class="ind__icon">TST</div>
+            <div><h3>测试与质量补强</h3><small>低风险 · 高杠杆</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>补齐单元测试、边界用例、端到端场景，重构测试数据与夹具。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>Copilot、Claude Code；配合覆盖率报告与变异测试使用。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>检查断言是否真的验证行为，避免「测试与实现同错」。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>覆盖率、变异测试得分、缺陷召回；风险是空转测试与维护成本上升。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal">
+          <div class="ind__head">
+            <div class="ind__icon">REV</div>
+            <div><h3>代码审查与安全</h3><small>嵌入式 · 需可解释</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>PR 初审、风险标注、依赖漏洞与密钥泄露检查、规范一致性。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>Bugbot、Copilot 审查、Claude Code 审查流程；接入现有 PR 工作流。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>处理误报、确认业务语义；AI 审查不能替代最终签发责任。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>缺陷召回率、误报率、审查时长；风险是误报疲劳与责任外包。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal" data-delay="1">
+          <div class="ind__head">
+            <div class="ind__icon">INT</div>
+            <div><h3>内部工具与小脚本</h3><small>非工程角色可参与</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>数据整理、报表生成、流程自动化、部门级小工具与看板。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>Trae Builder、CodeBuddy、低代码平台 + Agent；以自然语言或文档驱动。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>IT 提供模板与资产目录；控制数据访问与发布入口。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>交付数量、维护成本、复用率；风险是影子 IT、权限失控与重复建设。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal">
+          <div class="ind__head">
+            <div class="ind__icon">OPS</div>
+            <div><h3>数据管道与运维</h3><small>只读优先 · 谨慎执行</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>日志分析、故障定位、脚本生成、配置变更与巡检自动化。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>终端 Agent + 只读沙箱；生产变更必须人工审批与灰度。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>限制可执行命令；敏感操作双人复核，保留完整操作日志。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>MTTR、变更失败率、误操作次数；风险是生产误操作与凭据泄露。</dd></div>
+          </div>
+        </article>
+
+        <article class="ind reveal" data-delay="1">
+          <div class="ind__head">
+            <div class="ind__icon">LRN</div>
+            <div><h3>学习与结对编程</h3><small>重理解 · 不重产出</small></div>
+          </div>
+          <div class="ind__body">
+            <div class="ind__row"><dt>典型任务</dt><dd>读懂陌生代码库、解释报错、生成学习路径、模拟面试与代码走读。</dd></div>
+            <div class="ind__row"><dt>推荐形态</dt><dd>IDE 助手、聊天式 Agent；要求逐步解释而不是直接给答案。</dd></div>
+            <div class="ind__row"><dt>人类把关</dt><dd>让 AI 解释「为什么」，自己动手验证；避免跳过基础与盲目信任。</dd></div>
+            <div class="ind__row"><dt>验收与风险</dt><dd>上手时间、独立完成率、理解度自评；风险是能力空心化与依赖。</dd></div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="reveal" style="font-size:26px;margin:48px 0 20px">场景 → 工具形态速查</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">场景</th><th scope="col">优先形态</th><th scope="col">代表工具</th><th scope="col">权限建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>新功能与原型</strong></td><td>AI IDE / Builder</td><td>Cursor、Trae Builder、Replit Agent</td><td>沙箱内运行，代码默认不直接进生产</td></tr>
+            <tr><td><strong>存量 Bug 修复</strong></td><td>终端 Agent</td><td>Claude Code、Copilot、Codex、DeepSeek Harness</td><td>可读可改、可跑测试，禁止发布</td></tr>
+            <tr><td><strong>迁移与依赖升级</strong></td><td>云端并行 Agent</td><td>Codex、Devin Desktop、OpenHands</td><td>按模块分批，只提交 PR，不直接合并</td></tr>
+            <tr><td><strong>测试与质量补强</strong></td><td>IDE Agent</td><td>Copilot、Cline、Aider</td><td>仅允许改测试目录与夹具</td></tr>
+            <tr><td><strong>代码审查与安全</strong></td><td>PR Bot</td><td>Bugbot、Copilot Review、Claude Code 审查</td><td>只读仓库与 PR，不执行写操作</td></tr>
+            <tr><td><strong>内部工具与小脚本</strong></td><td>Builder / 低代码</td><td>Trae、CodeBuddy、Replit Agent</td><td>统一模板与资产目录，限制数据访问</td></tr>
+            <tr><td><strong>数据管道与运维</strong></td><td>终端 + 只读沙箱</td><td>Claude Code、DeepSeek Harness、OpenCode</td><td>默认只读，生产变更需双人审批</td></tr>
+            <tr><td><strong>学习与结对</strong></td><td>聊天 / IDE 助手</td><td>任意助手，要求逐步解释</td><td>只读，不自动提交</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note reveal mt-24">
+        <span class="note__ico">i</span>
+        <div><b>场景决定权限。</b>风险越高的场景，越应该缩小 Agent 的可操作范围：Bug 修复可读可改，迁移可并行但需分批，生产运维默认只读，发布动作始终保留人工确认。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 最佳实践 -->
+  <section class="section section--paper2" id="practices">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">06 / 实践</div>
+        <div>
+          <span class="eyebrow">Best Practices</span>
+          <h2>AI 编程的十条最佳实践</h2>
+          <p>从任务描述到权限治理，再到模型与 Harness 解耦，每一条都给出可检查的验收动作，而不是抽象口号。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card reveal">
+          <span class="feature__num">01</span>
+          <h3 style="margin-top:10px">把需求写成可执行规格</h3>
+          <p>固定五段式：目标、上下文、约束、验收、禁止项。规格越具体，模型越少猜测，返工越少。</p>
+          <p class="small mt-8"><strong>验收：</strong>另一个工程师只看规格，就能判断改动是否完成。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="feature__num">02</span>
+          <h3 style="margin-top:10px">建立项目级上下文</h3>
+          <p>在仓库中维护规则文件（如 AGENTS.md）、目录地图、测试命令、代码范例与历史决策，让每次任务都从同一份事实出发。</p>
+          <p class="small mt-8"><strong>验收：</strong>新会话无需重复解释架构，Agent 能直接找到入口与测试方式。</p>
+        </div>
+        <div class="card reveal">
+          <span class="feature__num">03</span>
+          <h3 style="margin-top:10px">先计划，后执行</h3>
+          <p>要求 Agent 先给出实施计划、影响面与风险点，人工确认后再改代码。计划阶段发现问题，成本最低。</p>
+          <p class="small mt-8"><strong>验收：</strong>计划中列出的文件与实际 diff 基本一致，无意外改动。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="feature__num">04</span>
+          <h3 style="margin-top:10px">控制 diff 大小与提交粒度</h3>
+          <p>一个提交只做一件事，单次改动尽量控制在几百行以内；大任务拆成可独立验证的小步，避免不可审查的巨型 PR。</p>
+          <p class="small mt-8"><strong>验收：</strong>每个 PR 能在 30 分钟内被完整理解与审查。</p>
+        </div>
+        <div class="card reveal">
+          <span class="feature__num">05</span>
+          <h3 style="margin-top:10px">测试先行，独立验证</h3>
+          <p>先写或先跑失败测试，再让 Agent 修改；修复后必须由独立流程复跑。禁止通过删除断言、跳过用例来「通过」。</p>
+          <p class="small mt-8"><strong>验收：</strong>测试先失败后通过，且断言强度未被降低。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="feature__num">06</span>
+          <h3 style="margin-top:10px">权限分层与密钥隔离</h3>
+          <p>把读取、修改、执行、发布拆成不同权限；生产凭据不进上下文，高风险命令保留人工批准，所有操作留痕。</p>
+          <p class="small mt-8"><strong>验收：</strong>越权请求被拒绝，日志可还原每一次关键操作。</p>
+        </div>
+        <div class="card reveal">
+          <span class="feature__num">07</span>
+          <h3 style="margin-top:10px">模型路由与成本预算</h3>
+          <p>简单补全与格式调整走低成本模型，复杂重构与长程任务用旗舰模型；设置单任务预算、超时与并发上限，按有效修复计算成本。</p>
+          <p class="small mt-8"><strong>验收：</strong>能看到每个团队/任务的用量与单位交付成本。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="feature__num">08</span>
+          <h3 style="margin-top:10px">把成功模式沉淀为资产</h3>
+          <p>把有效的提示、规则、脚本与工作流固化为团队模板和 Skill，定期复盘失败案例，让个体经验变成组织能力。</p>
+          <p class="small mt-8"><strong>验收：</strong>新成员能在一天内复用现有模板完成首个任务。</p>
+        </div>
+        <div class="card reveal">
+          <span class="feature__num">09</span>
+          <h3 style="margin-top:10px">模型与 Harness 解耦</h3>
+          <p>把「Agent 产品」和「底层模型」分开评估：优先选择可换模型、可换沙箱的 Harness（如 DeepSeek Harness、OpenCode、Kilo Code），避免被单一模型锁定；用自家任务集决定路由。</p>
+          <p class="small mt-8"><strong>验收：</strong>替换模型只需改配置，不改工作流与代码。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="feature__num">10</span>
+          <h3 style="margin-top:10px">插件、MCP 与供应链治理</h3>
+          <p>第三方插件、Skill 与 MCP 服务器应当作依赖管理：固定版本、审查权限、隔离凭据、记录来源，并保留一键回滚与禁用能力。</p>
+          <p class="small mt-8"><strong>验收：</strong>每个插件都能说清「读什么、写什么、连哪里」。</p>
+        </div>
+      </div>
+
+      <div class="two-col mt-40">
+        <div class="reveal">
+          <h3 style="font-size:24px;margin-top:0">可直接复制的任务模板</h3>
+          <p class="small">把任务描述固定成五段式，存进仓库作为团队默认格式。以下示例可直接改写使用。</p>
+        </div>
+        <div class="reveal" data-delay="1">
+          <pre class="codeblock"><span class="c"># 任务：为订单接口增加幂等键校验</span>
+
+<span class="k">## 目标</span>
+重复提交同一订单请求时，只创建一笔订单，并返回相同结果。
+
+<span class="k">## 上下文</span>
+- 入口：src/api/order/create.ts
+- 数据表：orders（见 db/schema.sql）
+- 现有测试：tests/order/create.test.ts
+- 约束：不改动公共 API 签名
+
+<span class="k">## 验收</span>
+1. 同一 idempotency-key 重复请求只产生一条记录
+2. 并发 10 次请求仅 1 次成功写入
+3. 新增测试通过，原有测试全绿
+
+<span class="k">## 禁止</span>
+- 不得删除或弱化现有断言
+- 不得引入新的第三方依赖
+- 不得修改 CI 配置
+
+<span class="k">## 交付</span>
+先给出实施计划与影响面，确认后再改代码。</pre>
+        </div>
+      </div>
+
+      <div class="table-wrap mt-40 reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">审查项</th><th scope="col">要问的问题</th><th scope="col">不通过的表现</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>范围</strong></td><td>改动是否只覆盖任务所需文件？</td><td>顺手重构、无关格式化、修改配置</td></tr>
+            <tr><td><strong>测试</strong></td><td>是否有先失败后通过的证据？</td><td>删除断言、跳过用例、只改快照</td></tr>
+            <tr><td><strong>依赖</strong></td><td>新增依赖是否必要、许可是否兼容？</td><td>引入未审计的包或升级无关依赖</td></tr>
+            <tr><td><strong>安全</strong></td><td>是否触碰密钥、权限、外部输入？</td><td>日志打印凭据、绕过校验、放宽权限</td></tr>
+            <tr><td><strong>可维护性</strong></td><td>命名、分层与现有代码一致吗？</td><td>重复实现、硬编码、缺少错误处理</td></tr>
+            <tr><td><strong>回滚</strong></td><td>出问题能否快速回退？</td><td>不可逆迁移、无灰度方案</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3 mt-24">
+        <div class="card reveal">
+          <span class="chip chip--orange">反模式 01</span>
+          <h3 style="font-size:18px;margin:14px 0 8px">用使用量代替产出</h3>
+          <p>把 Token 消耗、生成行数、日活当成成果，却不看合并周期、缺陷率与返工率。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="chip chip--orange">反模式 02</span>
+          <h3 style="font-size:18px;margin:14px 0 8px">让 Agent 改测试来「通过」</h3>
+          <p>测试失败就删断言、跳用例、改快照，最终得到一个变绿但不可信的构建。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <span class="chip chip--orange">反模式 03</span>
+          <h3 style="font-size:18px;margin:14px 0 8px">把生产凭据交给通用 Agent</h3>
+          <p>为图省事开放数据库写权限，一次误操作就可能造成不可挽回的损失。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 落地 -->
+  <section class="section" id="adoption">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">07 / 落地</div>
+        <div>
+          <span class="eyebrow">Enterprise Rollout</span>
+          <h2>企业引入 AI 编程的四步路径</h2>
+          <p>从个人效率到组织能力，中间隔着流程、平台与治理三道坎。</p>
+        </div>
+      </div>
+
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step__n">STEP 01</div>
+          <h3>试点选型</h3>
+          <p>选 2—3 个反馈快、可度量的团队，统一工具与模型，建立基线数据（周期、缺陷、满意度）。</p>
+        </div>
+        <div class="step">
+          <div class="step__n">STEP 02</div>
+          <h3>平台化</h3>
+          <p>沉淀内部知识库、代码规范与模板，接入 CI/CD 与代码评审，把个人技巧变成团队能力。</p>
+        </div>
+        <div class="step">
+          <div class="step__n">STEP 03</div>
+          <h3>流程重构</h3>
+          <p>重定义需求、开发、测试、发布的分工，允许非工程角色参与原型与内部工具建设。</p>
+        </div>
+        <div class="step">
+          <div class="step__n">STEP 04</div>
+          <h3>治理与规模化</h3>
+          <p>建立安全审计、成本核算与质量门禁，将 AI 编程纳入统一的软件资产与合规体系。</p>
+        </div>
+      </div>
+
+      <div class="two-col mt-40">
+        <div class="reveal">
+          <div class="note" style="margin-top:0">
+            <span class="note__ico">!</span>
+            <div><b>常见误区：</b>把 AI 编程当成「人头替代」。更有效的视角是<b>扩大软件供给</b>——让原本排不上期的小工具、内部系统和自动化脚本得以被生产出来。</div>
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="note" style="margin-top:0;background:var(--blue-soft)">
+            <span class="note__ico">→</span>
+            <div><b>衡量框架：</b>效率（周期 / 吞吐）、质量（缺陷 / 返工）、体验（开发者满意度）、风险（漏洞 / 许可 / 数据外泄）四维同时观察，避免单一指标优化。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 预测 -->
+  <section class="section section--paper2" id="outlook">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">08 / 预测</div>
+        <div>
+          <span class="eyebrow">Outlook 2027</span>
+          <h2>AI 编程的下一步</h2>
+        </div>
+      </div>
+
+      <div class="tl reveal">
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 形态</div>
+          <h4>从「AI 辅助 IDE」到「任务控制台」</h4>
+          <p>工程师的主要界面将从编辑器转向任务面板：派发工单、审阅 PR、处理例外。IDE 退居为智能体的执行环境之一。</p>
+        </div>
+        <div class="tl-item" data-tone="orange">
+          <div class="tl-date">2027 · 组织</div>
+          <h4>软件团队结构重排</h4>
+          <p>初级实现岗位需求下降，规格设计、系统架构、AI 质量工程与安全评审岗位上升，「一人多智能体」成为常态配置。</p>
+        </div>
+        <div class="tl-item" data-tone="green">
+          <div class="tl-date">2027 · 市场</div>
+          <h4>整合与并购继续</h4>
+          <p>编程智能体将并入更大的企业软件与云平台，独立工具通过差异化场景（合规、私有化、垂直行业）生存。</p>
+        </div>
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 边界</div>
+          <h4>非开发者成为重要供给方</h4>
+          <p>业务人员用自然语言与文档构建内部工具，IT 部门的角色转向平台运营、资产目录与风险治理。</p>
+        </div>
+      </div>
+
+      <div class="mt-40 reveal" style="display:flex;gap:14px;flex-wrap:wrap">
+        <a class="chip chip--blue" href="industries.html" style="padding:12px 20px;font-size:13px">继续阅读：行业应用 →</a>
+        <a class="chip" href="timeline.html" style="padding:12px 20px;font-size:13px">查看关键事件时间线 →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">AI 前沿观察 · 2026</div>
+        <p>一份独立的公开信息汇编，聚焦人工智能的技术演进、产业落地与治理议题。不构成投资建议。</p>
+        <p style="margin-top:14px"><a href="search.html" style="color:#7f9bff">全站搜索 →</a></p>
+      </div>
+      <div>
+        <h4>核心章节</h4>
+        <ul>
+          <li><a href="trends.html">全球趋势</a></li>
+          <li><a href="models.html">模型图谱</a></li>
+          <li><a href="coding.html">AI 编程</a></li>
+          <li><a href="industries.html">行业应用</a></li>
+          <li><a href="timeline.html">时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题</h4>
+        <ul>
+          <li><a href="compute.html">算力与能源</a></li>
+          <li><a href="agents.html">智能体经济</a></li>
+          <li><a href="invest.html">投资与市场</a></li>
+          <li><a href="robotics.html">具身智能</a></li>
+          <li><a href="products.html">AI 产品</a></li>
+          <li><a href="incidents.html">事故档案</a></li>
+          <li><a href="governance.html">治理与合规</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于数据</h4>
+        <ul>
+          <li><a href="sources.html">数据来源</a></li>
+          <li><a href="sources.html#method">口径与说明</a></li>
+          <li><a href="sources.html#formulas">本站推算公式</a></li>
+          <li><a href="changelog.html">更新日志</a></li>
+          <li>数据截至 2026 年 12 月 15 日</li>
+          <li>页面复核 2026 年 12 月 18 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> AI 前沿观察 · 公开资料整理</span>
+      <span>Models · Compute · Agents · Coding · Industries · Governance</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

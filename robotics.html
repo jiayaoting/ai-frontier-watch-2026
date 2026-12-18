@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>具身智能：人形机器人与物理世界 · AI 前沿观察 2026</title>
+<meta name="description" content="2026 具身智能专题：上半年全球人形机器人出货约 1.91 万台、中国占 97%；核心部件与规格（宇树 G1、优必选 Walker S2、智元 G2 Max）、GR00T 2/Gemini Robotics 2 基础模型、乐聚/智元/猛士真实产线案例、成本与供应链、自动驾驶与产业瓶颈。" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AI 前沿观察 2026" />
+<meta property="og:title" content="具身智能：人形机器人与物理世界 · AI 前沿观察 2026" />
+<meta property="og:description" content="2026 具身智能专题：上半年全球人形机器人出货约 1.91 万台、中国占 97%；核心部件与规格（宇树 G1、优必选 Walker S2、智元 G2 Max）、GR00T 2/Gemini Robotics 2 基础模型、乐聚/智元/猛士真实产线案例、成本与供应链、自动驾驶与产业瓶颈。" />
+<meta property="og:url" content="https://37omer04nhsldgv72qz.traesite.cn/robotics.html" />
+<meta property="og:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta name="twitter:title" content="具身智能：人形机器人与物理世界 · AI 前沿观察 2026" />
+<meta name="twitter:description" content="2026 具身智能专题：上半年全球人形机器人出货约 1.91 万台、中国占 97%；核心部件与规格（宇树 G1、优必选 Walker S2、智元 G2 Max）、GR00T 2/Gemini Robotics 2 基础模型、乐聚/智元/猛士真实产线案例、成本与供应链、自动驾驶与产业瓶颈。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314161b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232049ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23f5f2ea'/%3E%3C/svg%3E" />
+<link rel="canonical" href="https://37omer04nhsldgv72qz.traesite.cn/robotics.html" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="progress"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark"><span>AI</span></span>
+      <span>前沿观察<span class="brand__sub"> / 2026</span></span>
+    </a>
+    <button class="nav__toggle" aria-label="打开导航"><span></span><span></span><span></span></button>
+    <nav class="nav__links">
+      <a href="index.html">首页</a>
+      <a href="trends.html">全球趋势</a>
+      <a href="models.html">模型图谱</a>
+      <a href="coding.html">AI 编程</a>
+      <a href="industries.html">行业应用</a>
+      <details class="nav__more">
+        <summary>专题 <span class="nav__caret">▾</span></summary>
+        <div class="nav__more-menu">
+          <a href="search.html">全站搜索</a>
+          <a href="compute.html">算力与能源</a>
+          <a href="agents.html">智能体经济</a>
+          <a href="invest.html">投资与市场</a>
+          <a href="robotics.html">具身智能</a>
+          <a href="products.html">AI 产品</a>
+          <a href="incidents.html">事故档案</a>
+          <a href="governance.html">治理与合规</a>
+          <a href="timeline.html">时间线</a>
+        </div>
+      </details>
+      <a href="sources.html">数据来源</a>
+      <span class="nav__badge"><i></i>数据截至 2026.12.15</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="dark-hero">
+    <div class="dark-hero__glow"></div>
+    <div class="wrap">
+      <div class="hero__kicker">Special Report — Embodied AI</div>
+      <h1>机器人<br />开始<em>批量走出工厂</em>。</h1>
+      <p class="hero__lede">
+        2026 年上半年，全球人形机器人出货约 1.91 万台，中国占 97%。智元与宇树两家拿下约四分之三的市场，
+        特斯拉与 Figure 仍在试产。具身智能的竞争，正从「能不能走」转向「能不能干活、能不能回本」。
+      </p>
+      <div class="pill-row" style="margin:-20px 0 36px">
+        <span class="chip chip--blue">数据截至 2026.12.15</span>
+        <span class="chip">人形机器人</span>
+        <span class="chip">基础模型</span>
+        <span class="chip">自动驾驶</span>
+        <span class="chip">量产</span>
+      </div>
+      <div class="stat-row reveal">
+        <div class="stat">
+          <div class="stat__num"><span data-count="1.91" data-decimals="2">0</span><small>万台</small></div>
+          <div class="stat__label">2026 上半年全球人形机器人出货</div>
+          <div class="stat__src">SmartAnalyticsGlobal · 2026.08<a class="fn" href="sources.html#src-156" title="来源 156">[156]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="97">0</span><small>%</small></div>
+          <div class="stat__label">中国人形机器人出货占全球比重</div>
+          <div class="stat__src">SAG · 2026<a class="fn" href="sources.html#src-156" title="来源 156">[156]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="8400" data-decimals="0">0</span><small>台</small></div>
+          <div class="stat__label">智元机器人上半年出货，全球第一</div>
+          <div class="stat__src">SAG · 2026<a class="fn" href="sources.html#src-156" title="来源 156">[156]</a></div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="5900" data-decimals="0">0</span><small>台</small></div>
+          <div class="stat__label">宇树科技上半年出货，全球第二</div>
+          <div class="stat__src">SAG · 2026<a class="fn" href="sources.html#src-156" title="来源 156">[156]</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 出货 -->
+    <nav class="chapter-nav" aria-label="章节导航">
+    <div class="chapter-nav__inner">
+      <a href="#shipments">出货</a>
+      <a href="#stack">技术</a>
+      <a href="#players">玩家</a>
+      <a href="#use-cases">场景</a>
+      <a href="#cost">成本</a>
+      <a href="#av">自动驾驶</a>
+      <a href="#bottlenecks">瓶颈</a>
+      <a href="#outlook">判断</a>
+    </div>
+  </nav>
+
+<section class="section" id="shipments">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">01 / 出货</div>
+        <div>
+          <span class="eyebrow">Shipments</span>
+          <h2>中国厂商拿走了大部分出货</h2>
+          <p>全球前五名均为中国企业，合计份额 86%；美国头部三家合计约 3%，仍处于试产与小批量部署阶段。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="reveal" data-viz>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>2026 H1 人形机器人出货</h3>
+              <span>台</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">智元</span>
+                <div class="bar__track"><div class="bar__fill" data-w="100"></div></div>
+                <span class="bar__val">8400</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">宇树</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="70"></div></div>
+                <span class="bar__val">5900</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">特斯拉</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="11"></div></div>
+                <span class="bar__val">&lt;1000</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Figure</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="2"></div></div>
+                <span class="bar__val">约 150</span>
+              </div>
+            </div>
+            <p class="small mt-24">数据来自 SmartAnalyticsGlobal；特斯拉与 Figure 为试产或小批量交付，口径可能与国内厂商不同。</p>
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>量产的三种路径</h3>
+              <span>2025—2027</span>
+            </div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>整机量产</dt><dd>智元、宇树以整机出货抢占科研、展示与轻作业市场；供应链本地化带来成本优势。</dd></div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>工业先行</dt><dd>优必选 2026 上半年人形机器人销量 16123 台（含 921 台全尺寸），柳州工厂规划年产能超万台。</dd></div>
+            <div class="ind__row"><dt>自用试产</dt><dd>特斯拉 Optimus 第三代 7 月启动量产，2026 年目标 5—10 万台，先供内部工厂，2027 年再对外销售。</dd></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap mt-40 reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">厂商</th><th scope="col">2026 H1 出货</th><th scope="col">全球份额</th><th scope="col">主要场景</th><th scope="col">关键动作</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>智元机器人</strong></td><td>约 8400 台</td><td>44%</td><td>科研、展示、轻作业</td><td>整机量产与生态开放</td></tr>
+            <tr><td><strong>宇树科技</strong></td><td>约 5900 台<a class="fn" href="sources.html#src-156" title="来源 156">[156]</a></td><td>31%</td><td>科研、教育、巡检</td><td>2025 年出货超 5500 台；IPO 过会</td></tr>
+            <tr><td><strong>银河通用</strong></td><td>未披露</td><td>前五</td><td>零售、药店、无人店</td><td>轮式双臂，场景先行</td></tr>
+            <tr><td><strong>优必选</strong></td><td>16123 台（含非全尺寸）<a class="fn" href="sources.html#src-159" title="来源 159">[159]</a></td><td>前五</td><td>工厂、物流、商用</td><td>柳州工厂年产能超万台</td></tr>
+            <tr><td><strong>乐聚机器人</strong></td><td>未披露</td><td>前五</td><td>教育、科研、展厅</td><td>开源与开发者生态</td></tr>
+            <tr><td><strong>Tesla Optimus</strong></td><td>不足 1000 台<a class="fn" href="sources.html#src-158" title="来源 158">[158]</a></td><td>约 3%（美企合计）</td><td>内部工厂</td><td>Gen 3 量产，2027 对外</td></tr>
+            <tr><td><strong>Figure</strong></td><td>约 150 台</td><td>约 1%</td><td>物流、制造试点</td><td>Helix 模型与产线合作</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note reveal mt-16">
+        <span class="note__ico">i</span>
+        <div><b>口径说明：</b>2026 年上半年全球人形机器人出货，SAG 口径约 1.91 万台，Counterpoint 口径超过 2.2 万台，差异主要来自是否计入小型科研与教育机型。宇树招股书披露累计产量约 1.1 万台<a class="fn" href="sources.html#src-237" title="来源 237">[237]</a>，其中 2025 年出货超 5500 台；IDC 统计其 2026 上半年出货约 5000 台。引用时请注明机构与统计范围。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 技术栈 -->
+  <section class="section section--paper2" id="stack">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">02 / 技术</div>
+        <div>
+          <span class="eyebrow">Stack</span>
+          <h2>一台人形机器人，六个难点</h2>
+          <p>硬件决定能不能动，模型决定能不能干活，数据决定能不能泛化。</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>本体与关节</h3>
+          <p>自由度、扭矩密度、散热与重量平衡；腿部与手臂的关节模组决定运动能力与成本。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>灵巧手</h3>
+          <p>手指数、触觉与力控决定能否操作真实物体；也是成本最高、可靠性最难的部件之一。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>感知</h3>
+          <p>视觉、深度、力觉与 IMU 融合；在光照变化、遮挡与动态环境中保持稳定。</p>
+        </div>
+        <div class="card reveal">
+          <h3>VLA / 机器人基础模型</h3>
+          <p>把视觉、语言与动作统一建模；π0、GR00T N2、Gemini Robotics 2.0、Helix 是代表路线。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>数据与仿真</h3>
+          <p>真实遥操作数据昂贵，仿真与合成数据补充；Sim2Real 差距仍是规模化瓶颈。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>安全与续航</h3>
+          <p>人机共处的力限制、急停与责任边界；电池能量密度决定连续作业时长。</p>
+        </div>
+      </div>
+
+      <div class="note reveal mt-24">
+        <span class="note__ico">i</span>
+        <div><b>2026 的分水岭：</b>从「演示动作」转向「连续作业」。能在真实产线连续运行 8 小时、故障可恢复，比一次后空翻更有价值。</div>
+      </div>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">核心部件：决定成本与性能</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">部件</th><th scope="col">关键指标</th><th scope="col">主流方案</th><th scope="col">成本 / 趋势</th><th scope="col">难点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>关节模组</strong></td><td>扭矩密度、响应、寿命</td><td>无框力矩电机 + 减速器 + 编码器</td><td>占整机成本较高，随规模下降</td><td>散热、一致性、轻量化</td></tr>
+            <tr><td><strong>谐波减速器</strong></td><td>精度、背隙、寿命</td><td>国产谐波 / 行星减速器</td><td>单价由约 1280 元降至 410 元</td><td>精度保持性与空载寿命</td></tr>
+            <tr><td><strong>行星滚柱丝杠</strong></td><td>推力、效率、寿命</td><td>直线执行器方案</td><td>由 1.5—2.5 万元降至 2000—4000 元</td><td>加工精度、批量一致性</td></tr>
+            <tr><td><strong>灵巧手</strong></td><td>自由度、触觉、力控</td><td>多指 + 触觉传感器</td><td>由约 5 万元降至 1 万元以下；BOM 约 2.8 万元</td><td>空心杯电机、寿命、成本</td></tr>
+            <tr><td><strong>电池</strong></td><td>能量密度、换电</td><td>1.5kWh 级电池包；热插拔</td><td>续航约 2—3.5 小时；3 分钟换电</td><td>重量、安全、循环寿命</td></tr>
+            <tr><td><strong>计算平台</strong></td><td>算力、功耗、实时性</td><td>端侧 GPU / SoC</td><td>占 BOM 比例上升</td><td>散热、功耗、实时控制</td></tr>
+            <tr><td><strong>传感器</strong></td><td>深度、力觉、姿态</td><td>双目 / 深度相机、IMU、力/触觉</td><td>多模态融合增加成本</td><td>标定、遮挡、动态环境</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">成本数据来自 2026 年产业链调研与公开研报，不同规格与采购量差异较大；灵巧手 BOM 中空心杯电机约占一半。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">机器人基础模型：从 VLA 到世界动作模型</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">机构</th><th scope="col">类型</th><th scope="col">开放程度</th><th scope="col">能力重点</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>GR00T 2</strong></td><td>NVIDIA</td><td>世界动作模型（WAM）</td><td>代码 2026.12 开放</td><td>同时预测未来视频与动作，支持夹爪、灵巧手与人形</td><td>2026.11 发布</td></tr>
+            <tr><td><strong>Gemini Robotics ER 2</strong></td><td>Google DeepMind</td><td>具身推理模型</td><td>闭源，早期伙伴</td><td>任务编排、进度理解、成功检测、空间推理</td><td>2026.07</td></tr>
+            <tr><td><strong>Gemini Robotics 2</strong></td><td>Google DeepMind</td><td>VLA</td><td>闭源</td><td>视觉—语言—动作端到端控制</td><td>2026.07</td></tr>
+            <tr><td><strong>π0 系列</strong></td><td>Physical Intelligence</td><td>VLA</td><td>部分开放</td><td>通用操作、跨本体迁移</td><td>持续迭代</td></tr>
+            <tr><td><strong>Helix</strong></td><td>Figure</td><td>VLA</td><td>闭源</td><td>上半身连续控制、双手协同</td><td>随 Figure 部署</td></tr>
+            <tr><td><strong>OpenVLA / SmolVLA</strong></td><td>开源社区</td><td>VLA</td><td>开源</td><td>研究复现、轻量部署</td><td>生态活跃</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">VLA 负责「看懂并动作」，世界动作模型进一步预测「动作之后会发生什么」；真正的差距在数据规模与闭环能力，而不只是模型结构。</p>
+    </div>
+  </section>
+
+  <!-- 03 玩家 -->
+  <section class="section section--dark" id="players">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">03 / 玩家</div>
+        <div>
+          <span class="eyebrow">Players</span>
+          <h2>中美两条路线</h2>
+          <p>中国靠供应链与量产成本，美国靠模型能力与场景资本；欧洲与日韩在零部件与工业场景保有优势。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">中国：量产与场景</h3>
+          <p style="color:#a6adba">智元、宇树、优必选、银河通用、乐聚、傅利叶形成整机梯队；关节、灵巧手、电池与代工供应链完整，出货规模领先。</p>
+          <p class="small mt-8" style="color:#8c94a3">优势：成本、交付、场景密度；短板：高端模型与数据闭环</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">美国：模型与资本</h3>
+          <p style="color:#a6adba">Tesla、Figure、1X、Boston Dynamics 押注端到端模型与通用能力；资本充裕，但量产与成本仍是挑战。</p>
+          <p class="small mt-8" style="color:#8c94a3">优势：模型、算力、资本；短板：供应链与量产节奏</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">欧洲与日韩</h3>
+          <p style="color:#a6adba">在减速器、伺服、传感器与工业机器人上占优；人形整机布局相对谨慎，更多切入零部件与行业方案。</p>
+          <p class="small mt-8" style="color:#8c94a3">优势：精密制造、工业客户；短板：整机生态</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">跨界玩家</h3>
+          <p style="color:#a6adba">Meta 被传与傅利叶合作；车企、家电与互联网公司以投资、场景或模型切入，推动供应链成熟。</p>
+          <p class="small mt-8" style="color:#8c94a3">优势：流量、场景、资本；短板：主业协同不确定</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 场景 -->
+  <section class="section" id="use-cases">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">04 / 场景</div>
+        <div>
+          <span class="eyebrow">Use Cases</span>
+          <h2>先干什么活</h2>
+          <p>越标准化、越重复、越少与人接触的场景，越容易先回本。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">场景</th><th scope="col">当前成熟度</th><th scope="col">典型任务</th><th scope="col">回本逻辑</th><th scope="col">主要瓶颈</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>工厂</strong></td><td>试点 → 小批量</td><td>搬运、上下料、质检、装配</td><td>替代重复岗位、提升节拍</td><td>稳定性、节拍、安全</td></tr>
+            <tr><td><strong>物流仓储</strong></td><td>试点</td><td>分拣、码垛、装卸</td><td>替代高强度体力岗位</td><td>抓取泛化、续航</td></tr>
+            <tr><td><strong>零售 / 药店</strong></td><td>小批量</td><td>导购、取货、盘点</td><td>延长营业时间、降低人力</td><td>交互能力、场景复杂度</td></tr>
+            <tr><td><strong>巡检 / 能源</strong></td><td>小批量</td><td>电站、园区、管廊巡检</td><td>替代高危作业</td><td>地形适应、可靠性</td></tr>
+            <tr><td><strong>家庭</strong></td><td>早期</td><td>整理、清洁、陪伴</td><td>长期看护与家务</td><td>安全、成本、泛化</td></tr>
+            <tr><td><strong>科研 / 教育</strong></td><td>规模出货</td><td>算法验证、教学演示</td><td>研发与教学预算</td><td>价格、易用性</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">真实产线：五个可核对样本</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">场景</th><th scope="col">规模</th><th scope="col">节拍 / 成功率</th><th scope="col">运行表现</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>乐聚 × 兆丰机电</strong></td><td>汽车零部件上料</td><td>15 台同步作业</td><td>单循环 &lt;40 秒；成功率 98%</td><td>连续无故障运行超 2 个月；月采集 4 万+ 条数据</td></tr>
+            <tr><td><strong>智元 G2 × 龙旗科技</strong></td><td>平板产线 MMIT 上下料</td><td>未披露</td><td>单工序 18—20 秒；每小时 310 件</td><td>自动适应扰动、分拣不良品、与测试设备互通</td></tr>
+            <tr><td><strong>智元 G2 × 均胜电子</strong></td><td>汽车零部件柔性装配</td><td>未披露</td><td>最快 12.97 秒；成功率 &gt;99%</td><td>三销定位等高难度装配</td></tr>
+            <tr><td><strong>猛士汽车总装</strong></td><td>总装工位</td><td>多款国产机器人</td><td>抓取成功率 90%→95.6%；节拍 65→20 秒</td><td>多轮工业场景迭代</td></tr>
+            <tr><td><strong>BMW 工厂</strong></td><td>钣金件上料</td><td>未披露</td><td>2025 年装载 9 万+ 件</td><td>VLA 模型驱动的连续作业</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">「试点」与「常态化作业」的分界线，是能否在真实扰动下连续运行数月，而不是单次演示成功。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">进厂五道门槛</h3>
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>节拍</h3>
+          <p>单件作业时间必须接近或优于人工节拍；40 秒、20 秒、12.97 秒是不同工位的真实门槛。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>成功率</h3>
+          <p>98% 与 99% 看似接近，放到日产千件的产线上就是每天数十次异常；必须配自动重试与人工兜底。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>MTBF</h3>
+          <p>连续无故障运行时间决定维护成本；两个月是起点，工业客户通常要求更长。</p>
+        </div>
+        <div class="card reveal">
+          <h3>系统集成</h3>
+          <p>机器人必须与 MES、测试设备、AGV 和工位实时互通，否则只是孤立 automation。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>安全</h3>
+          <p>人机共处的力限制、急停、区域隔离与保险；通过安全评估才能进入量产工位。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>回本</h3>
+          <p>按「替代人工月成本 + 维护 + 折旧」算账；当前多数项目仍需 2—3 年回本。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 成本 -->
+  <section class="section section--paper2" id="cost">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">05 / 成本</div>
+        <div>
+          <span class="eyebrow">Cost &amp; Supply Chain</span>
+          <h2>价格战先发生在供应链</h2>
+          <p>整机厂还在亏钱抢场景，上游零部件已经先降价、先赚钱。降本是规模化的前提，也是行业洗牌的开始。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">部件</th><th scope="col">此前价格</th><th scope="col">2026 价格</th><th scope="col">降幅</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>谐波减速器</strong></td><td>约 1280 元<a class="fn" href="sources.html#src-185" title="来源 185">[185]</a></td><td>约 410 元</td><td>-67.9%</td><td>国产替代与规模效应；精度与寿命仍有差距</td></tr>
+            <tr><td><strong>行星滚柱丝杠</strong></td><td>1.5—2.5 万元</td><td>2000—4000 元</td><td>约 -80%</td><td>直线执行器关键件，加工一致性是难点</td></tr>
+            <tr><td><strong>灵巧手</strong></td><td>约 5 万元<a class="fn" href="sources.html#src-186" title="来源 186">[186]</a></td><td>1 万元以下</td><td>约 -80%</td><td>BOM 约 2.8 万元，目标降至 1.5 万元</td></tr>
+            <tr><td><strong>空心杯电机</strong></td><td>约 1200 元 / 个</td><td>随规模下降</td><td>—</td><td>单只灵巧手约用 12 个，是最大成本项</td></tr>
+            <tr><td><strong>整机</strong></td><td>数十万元</td><td>G1 约 1.6 万美元起；G2 Max 约 7—9.5 万美元</td><td>—</td><td>价格带从科研走向工业与商用</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">2026 年中国人形机器人出货预计约 10 万台，2025 年刚过万台；产量曲线很陡，但离真正的规模量产仍有距离。</p>
+
+      <div class="grid-3 mt-40">
+        <div class="card reveal">
+          <h3>供应链先赚钱</h3>
+          <p>减速器、丝杠、电机与灵巧手厂商先受益；整机厂仍在用亏损换场景与数据。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>以价换量</h3>
+          <p>整机价格快速下探，但客户购买决策仍取决于节拍、成功率与维护成本，而非单价。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>国产替代</h3>
+          <p>国产谐波减速器价格约为海外龙头的 40%—60%，但精度保持性与专用标准仍需补课。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 自动驾驶 -->
+  <section class="section" id="av">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">06 / 自动驾驶</div>
+        <div>
+          <span class="eyebrow">Autonomous Driving</span>
+          <h2>具身智能最大规模的商业化</h2>
+          <p>自动驾驶是「感知—决策—执行」闭环最成熟的形态，也是机器人数据与安全体系的重要参照。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">玩家</th><th scope="col">路线</th><th scope="col">规模</th><th scope="col">区域</th><th scope="col">关键变量</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Waymo</strong></td><td>多传感器 + 高精地图</td><td>多城全无人运营</td><td>美国</td><td>扩张速度、单车成本</td></tr>
+            <tr><td><strong>Tesla FSD</strong></td><td>纯视觉 + 端到端</td><td>大规模车队</td><td>美国 / 中国</td><td>监管、接管率</td></tr>
+            <tr><td><strong>萝卜快跑</strong></td><td>多传感器 + 车路云</td><td>中国多城运营</td><td>中国</td><td>城市覆盖、盈利</td></tr>
+            <tr><td><strong>小马智行 / 文远知行</strong></td><td>多传感器 + 全无人</td><td>Robotaxi 车队</td><td>中国 / 中东</td><td>牌照、单车经济</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">自动驾驶的安全数据与责任框架，将直接影响人形机器人在公共空间的法律地位。</p>
+    </div>
+  </section>
+
+  <!-- 06 瓶颈 -->
+  <!-- 07 瓶颈 -->
+  <section class="section section--paper2" id="bottlenecks">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">07 / 瓶颈</div>
+        <div>
+          <span class="eyebrow">Bottlenecks</span>
+          <h2>离「通用」还有多远</h2>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>数据</h3>
+          <p>真实操作数据稀缺且昂贵；仿真数据与真实世界存在差距，跨场景泛化困难。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>可靠性</h3>
+          <p>一次摔倒可能造成人身或设备伤害；平均无故障时间与可维护性尚未达到工业标准。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>成本</h3>
+          <p>整机成本仍高于两年人工成本；灵巧手与关节模组是降本关键。</p>
+        </div>
+        <div class="card reveal">
+          <h3>续航</h3>
+          <p>高功率动作与长时间作业矛盾；电池能量密度与换电方案决定可用性。</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>安全与责任</h3>
+          <p>人机共处的力限制、急停与保险体系不完善；事故责任界定不清。</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>投资回报</h3>
+          <p>客户按「替代人工的月成本」算账；当前多数场景仍需补贴或试点预算。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 判断 -->
+  <section class="section" id="outlook">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">08 / 判断</div>
+        <div>
+          <span class="eyebrow">Outlook 2027</span>
+          <h2>四个判断</h2>
+        </div>
+      </div>
+
+      <div class="tl reveal">
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 量产</div>
+          <h4>出货继续翻倍，但集中在少数厂商</h4>
+          <p>中国供应链把整机成本压低，头部厂商份额进一步集中；美国厂商仍在验证量产能力。</p>
+        </div>
+        <div class="tl-item" data-tone="orange">
+          <div class="tl-date">2027 · 场景</div>
+          <h4>工厂与物流先行，家庭仍早</h4>
+          <p>标准化、重复性、少人接触的场景先回本；家庭场景受安全与成本约束，进展更慢。</p>
+        </div>
+        <div class="tl-item" data-tone="green">
+          <div class="tl-date">2027 · 模型</div>
+          <h4>VLA 模型成为差异化</h4>
+          <p>端到端操作模型与数据飞轮决定泛化能力；只会做动作演示的公司会被淘汰。</p>
+        </div>
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 资本</div>
+          <h4>从讲故事转向看订单</h4>
+          <p>估值将按出货、订单与毛利定价；没有量产与客户复购的公司融资难度上升。</p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        「人形机器人的第一性原理不是像人，而是能替代一段可计价的工作。」
+        <cite>本刊观察</cite>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">AI 前沿观察 · 2026</div>
+        <p>一份独立的公开信息汇编，聚焦人工智能的技术演进、产业落地与治理议题。不构成投资建议。</p>
+        <p style="margin-top:14px"><a href="search.html" style="color:#7f9bff">全站搜索 →</a></p>
+      </div>
+      <div>
+        <h4>核心章节</h4>
+        <ul>
+          <li><a href="trends.html">全球趋势</a></li>
+          <li><a href="models.html">模型图谱</a></li>
+          <li><a href="coding.html">AI 编程</a></li>
+          <li><a href="industries.html">行业应用</a></li>
+          <li><a href="timeline.html">时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题</h4>
+        <ul>
+          <li><a href="compute.html">算力与能源</a></li>
+          <li><a href="agents.html">智能体经济</a></li>
+          <li><a href="invest.html">投资与市场</a></li>
+          <li><a href="robotics.html">具身智能</a></li>
+          <li><a href="products.html">AI 产品</a></li>
+          <li><a href="incidents.html">事故档案</a></li>
+          <li><a href="governance.html">治理与合规</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于数据</h4>
+        <ul>
+          <li><a href="sources.html">数据来源</a></li>
+          <li><a href="sources.html#method">口径与说明</a></li>
+          <li><a href="sources.html#formulas">本站推算公式</a></li>
+          <li><a href="changelog.html">更新日志</a></li>
+          <li>数据截至 2026 年 12 月 15 日</li>
+          <li>页面复核 2026 年 12 月 18 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> AI 前沿观察 · 公开资料整理</span>
+      <span>Models · Compute · Agents · Coding · Industries · Governance</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

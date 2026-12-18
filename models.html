@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>模型图谱：全球大模型发展盘点 · AI 前沿观察 2026</title>
+<meta name="description" content="2026 年全球大模型全景盘点：26 家实验室、40+ 模型家族，含 2026 发布节奏、六款旗舰深度档案、模型家族谱系、参数与架构、价格与成本、七维能力矩阵、多模态与 Agent 能力、获取与部署，以及开源版图和选型指南。" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AI 前沿观察 2026" />
+<meta property="og:title" content="模型图谱：全球大模型发展盘点 · AI 前沿观察 2026" />
+<meta property="og:description" content="2026 年全球大模型全景盘点：26 家实验室、40+ 模型家族，含 2026 发布节奏、六款旗舰深度档案、模型家族谱系、参数与架构、价格与成本、七维能力矩阵、多模态与 Agent 能力、获取与部署，以及开源版图和选型指南。" />
+<meta property="og:url" content="https://37omer04nhsldgv72qz.traesite.cn/models.html" />
+<meta property="og:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://37omer04nhsldgv72qz.traesite.cn/assets/og.png" />
+<meta name="twitter:title" content="模型图谱：全球大模型发展盘点 · AI 前沿观察 2026" />
+<meta name="twitter:description" content="2026 年全球大模型全景盘点：26 家实验室、40+ 模型家族，含 2026 发布节奏、六款旗舰深度档案、模型家族谱系、参数与架构、价格与成本、七维能力矩阵、多模态与 Agent 能力、获取与部署，以及开源版图和选型指南。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314161b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232049ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23f5f2ea'/%3E%3C/svg%3E" />
+<link rel="canonical" href="https://37omer04nhsldgv72qz.traesite.cn/models.html" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="progress"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark"><span>AI</span></span>
+      <span>前沿观察<span class="brand__sub"> / 2026</span></span>
+    </a>
+    <button class="nav__toggle" aria-label="打开导航"><span></span><span></span><span></span></button>
+    <nav class="nav__links">
+      <a href="index.html">首页</a>
+      <a href="trends.html">全球趋势</a>
+      <a href="models.html">模型图谱</a>
+      <a href="coding.html">AI 编程</a>
+      <a href="industries.html">行业应用</a>
+      <details class="nav__more">
+        <summary>专题 <span class="nav__caret">▾</span></summary>
+        <div class="nav__more-menu">
+          <a href="search.html">全站搜索</a>
+          <a href="compute.html">算力与能源</a>
+          <a href="agents.html">智能体经济</a>
+          <a href="invest.html">投资与市场</a>
+          <a href="robotics.html">具身智能</a>
+          <a href="products.html">AI 产品</a>
+          <a href="incidents.html">事故档案</a>
+          <a href="governance.html">治理与合规</a>
+          <a href="timeline.html">时间线</a>
+        </div>
+      </details>
+      <a href="sources.html">数据来源</a>
+      <span class="nav__badge"><i></i>数据截至 2026.12.15</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="dark-hero">
+    <div class="dark-hero__glow"></div>
+    <div class="wrap">
+      <div class="hero__kicker">Special Report — Foundation Models</div>
+      <h1>模型图谱<br />二十六家实验室，<em>一张能力地图</em>。</h1>
+      <p class="hero__lede">
+        从 GPT-6.3 Astra、Claude Fable 5.2、Gemini 4，到 DeepSeek-V4、Qwen3.8、Kimi K3，
+        2026 年的模型竞赛已从「参数规模」转向「单位成本下的可用智能」。
+        本专题按阵营、实验室与模型家族逐一盘点。
+      </p>
+      <div class="pill-row" style="margin:-20px 0 36px">
+        <span class="chip chip--blue">数据截至 2026.12.15</span>
+        <span class="chip">26 家实验室</span>
+        <span class="chip">40+ 模型家族</span>
+        <span class="chip">中文 / 英文 / 开源三线并进</span>
+      </div>
+      <div class="stat-row reveal">
+        <div class="stat">
+          <div class="stat__num"><span data-count="65" data-decimals="1">0</span><small>分</small></div>
+          <div class="stat__label">Claude Fable 5.2 的 AA 智能指数，全球第一</div>
+          <div class="stat__src">Artificial Analysis · 2026.12.05</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="50.2" data-decimals="1">0</span><small>%</small></div>
+          <div class="stat__label">FrontierCode 2.0 智能体编程最高分</div>
+          <div class="stat__src">FrontierCode · 2026.12</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="2.4" data-decimals="1">0</span><small>万亿</small></div>
+          <div class="stat__label">Qwen3.8-Max 与文心 5.0 的总参数规模</div>
+          <div class="stat__src">官方发布 · 2026</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="1" data-decimals="0">0</span><small>M</small></div>
+          <div class="stat__label">旗舰模型的主流上下文长度</div>
+          <div class="stat__src">厂商文档 · 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="chapter-nav" aria-label="章节导航">
+    <div class="chapter-nav__inner">
+      <a href="#landscape">格局</a>
+      <a href="#overseas">海外</a>
+      <a href="#china">中国</a>
+      <a href="#compare">对比</a>
+      <a href="#open">开源</a>
+      <a href="#select">选型</a>
+      <a href="#calculator">计算器</a>
+      <a href="#outlook">判断</a>
+    </div>
+  </nav>
+
+  <!-- 01 格局 -->
+  <section class="section" id="landscape">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">01 / 格局</div>
+        <div>
+          <span class="eyebrow">Landscape</span>
+          <h2>三个阵营，两种路线</h2>
+          <p>美国前沿实验室以闭源旗舰争夺能力上限；中国形成「开源权重 + 闭源 API」双轨；欧洲与云厂商则在开放权重、性价比与行业集成上寻找位置。</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <span class="chip chip--blue">阵营 A</span>
+          <h3 style="margin:14px 0 8px">美国前沿闭源</h3>
+          <p>OpenAI、Anthropic、Google DeepMind、xAI 构成第一梯队，旗舰模型以订阅与 API 变现，能力迭代以月为单位。</p>
+          <p class="small mt-8">代表：GPT-6.3 Astra、Claude Fable 5.2、Gemini 4、Grok 4.7</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <span class="chip chip--orange">阵营 B</span>
+          <h3 style="margin:14px 0 8px">中国双轨</h3>
+          <p>DeepSeek、阿里 Qwen、月之暗面、智谱以开源权重建立生态；字节、百度、腾讯、讯飞以闭源模型深耕产品与行业。</p>
+          <p class="small mt-8">代表：DeepSeek-V4、Qwen3.8、Kimi K3.1、GLM-5.4、豆包 2.0、文心 5.0</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <span class="chip chip--green">阵营 C</span>
+          <h3 style="margin:14px 0 8px">欧洲与云厂商</h3>
+          <p>Mistral 以开放权重守住欧洲阵地；Amazon、Microsoft、NVIDIA 以自研模型补齐云与硬件生态，强调单位任务成本。</p>
+          <p class="small mt-8">代表：Mistral Large 4、Nova 2、MAI 系列、Nemotron 3</p>
+        </div>
+      </div>
+
+      <div class="two-col mt-40">
+        <div class="reveal" data-viz>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>AA 智能指数前三</h3>
+              <span>2026.12.05 · 综合九项评测</span>
+            </div>
+            <div class="bars">
+              <div class="bar__row">
+                <span class="bar__label">Claude Fable 5.2</span>
+                <div class="bar__track"><div class="bar__fill" data-w="100"></div></div>
+                <span class="bar__val">65.0</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">Gemini 4 Neon</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--orange" data-w="95.4"></div></div>
+                <span class="bar__val">62.0</span>
+              </div>
+              <div class="bar__row">
+                <span class="bar__label">GPT-6.3 Astra</span>
+                <div class="bar__track"><div class="bar__fill bar__fill--ink" data-w="95.4"></div></div>
+                <span class="bar__val">62.0</span>
+              </div>
+            </div>
+            <p class="small mt-24">第三方榜单存在口径差异：BenchLM 记录 Fable 5.2 为 64.8、GPT-6.2 Astra 为 62.2、Gemini 4 Neon 为 61.5。榜单用于筛候选，不能替代自有任务评测。</p>
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>2026 年的三条主线</h3>
+              <span>技术路线</span>
+            </div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>稀疏 MoE 成为默认</dt><dd>2.4 万亿总参数 / 950 亿激活、1 万亿 / 420 亿激活成为旗舰常态，用激活稀疏度换推理成本。</dd></div>
+            <div class="ind__row" style="margin-bottom:18px"><dt>100 万上下文普及</dt><dd>长文档、整仓库与长程 Agent 任务推动 1M 从卖点变成标配，缓存与检索成为成本关键。</dd></div>
+            <div class="ind__row"><dt>后训练转向 Agent</dt><dd>竞争焦点从单轮问答转向工具调用、长程规划、计算机操作与多智能体协作。</dd></div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">2026 发布节奏</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">月份</th><th scope="col">代表性模型发布</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1 月</strong></td><td>文心 5.0 正式版（1.22，2.4T 原生全模态）</td></tr>
+            <tr><td><strong>2 月</strong></td><td>豆包 2.0（2.14，Pro / Lite / Mini / Code 四款）</td></tr>
+            <tr><td><strong>3 月</strong></td><td>NVIDIA Nemotron 3 Ultra / Omni / VoiceChat（3.16）</td></tr>
+            <tr><td><strong>4 月</strong></td><td>Meta Muse Spark 上线；Llama 5 仍未发布</td></tr>
+            <tr><td><strong>5 月</strong></td><td>Amazon Nova 2 Sonic 升级，语音生成幻觉下降 88%</td></tr>
+            <tr><td><strong>6 月</strong></td><td>Kimi K2.7 Code（6.12，¥6.5 / ¥27）</td></tr>
+            <tr><td><strong>7 月</strong></td><td>腾讯混元 Hy3（7.6）；xAI 确认 Grok 4.6 在研（约 2T）</td></tr>
+            <tr><td><strong>8 月</strong></td><td>DeepSeek V4 Pro（8.13）；Qwen3.8 开源（8.14）；Meta Muse Glimmer</td></tr>
+            <tr><td><strong>9 月</strong></td><td>GPT-6 Astra（9.3）；DeepSeek V4.1-Flash（9.9）；Kimi K2.8 Preview（9.13）；Grok 4.7（9.21）；Claude Opus 5.5（9.22）</td></tr>
+            <tr><td><strong>10 月</strong></td><td>Mistral Large 4（10.6）；Gemini 4 Argon（10.13）；Muse Spark Open（10.15）；Kimi K3.1 Pro（10.24）；GPT-6.1 Terra（10.26）；星火 X2.6（10.26）</td></tr>
+            <tr><td><strong>11 月</strong></td><td>混元 Hy4（11.4）；Claude Fable 5.2（11.9）；GPT-6.2 Astra（11.17）；微软七款 MAI（11.18）；GLM-5.4（11.23）</td></tr>
+            <tr><td><strong>12 月</strong></td><td>Amazon Ergo（12.1）；阶跃 Step 5（12.1）；MiniMax M4（12.3）；Qwen4-35B-A3B（12.3）；Nano Banana 3（12.8）；Gemini Transcribe 1（12.10）；GPT-6.3 Astra（12.11）；DeepSeek-V4.1-Flash-1214（12.14）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">仅列本专题覆盖的代表性发布，完整事件见「时间线」页。</p>
+    </div>
+  </section>
+
+  <!-- 02 海外 -->
+  <section class="section section--dark" id="overseas">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">02 / 海外</div>
+        <div>
+          <span class="eyebrow">Global Labs</span>
+          <h2>海外：十一股力量</h2>
+          <p>从闭源旗舰到开放权重，从通用模型到行业与硬件生态，海外阵营的分化比榜单名次更值得关注。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">OpenAI</h3>
+          <p style="color:#a6adba">GPT-6 家族在 2026 年完成四代迭代：GPT-6（9.3）、GPT-6.1 Terra（10.26）、GPT-6.2 Astra / Sol（11.17）、GPT-6.3 Astra（12.11）。6.3 首次直接感知声音与运动，不再只依赖转写与静帧；支持单目标最长 24 小时的持久模式，定价与 6.2 持平。同日 GPT-5 / o3 全系下线。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：GPT-6.3 Astra / Sol · 105 万上下文 · $8 / $40 · 闭源</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Anthropic</h3>
+          <p style="color:#a6adba">Claude 5 代以「长周期技术工作」为定位。Fable 5.2 与 Mythos 5.2（11.9）在 AA 智能指数与 FrontierCode 2.0 上同时登顶，企业市场与编程场景优势明显。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Claude Fable 5.2 / Mythos 5.2 / Opus 5.5 · 100 万上下文 · $10 / $50 · 闭源</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Google DeepMind</h3>
+          <p style="color:#a6adba">Gemini 4 以 Carbon / Argon / Neon / Hydrogen 覆盖不同成本档位，延续原生多模态与超长上下文优势；Antigravity 承接 Agent 与开发入口。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Gemini 4 Pro / Neon / Hydrogen · 200 万上下文 · $1.25 / $10 · 闭源</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Meta</h3>
+          <p style="color:#a6adba">Llama 5 截至 2026 年 11 月仍未发布，Llama 4 Scout / Maverick（2025.4）仍是 Llama 线最新通用模型；Meta 已把新一代能力放到 Muse 品牌：Muse Spark（4 月）、Muse Glimmer（8 月，约 300 亿参数，Apache 2.0）、Muse Spark Open（10.15，8160 亿参数）。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Muse Spark Open / Muse Glimmer · 开源权重 · 自定义许可</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">xAI</h3>
+          <p style="color:#a6adba">Grok 4.7 于 9 月 21 日成为旗舰，50 万上下文、$2 / $6，主打实时信息与推理；Grok 4.6 正在研发，参数规模约 2 万亿，目标对标 Kimi K3。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Grok 4.7 · 50 万上下文 · $2 / $6 · 闭源</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Mistral AI</h3>
+          <p style="color:#a6adba">Mistral Large 4 于 10 月 6 日开放预览：6850 亿参数、51.2 万上下文、开放权重，瞄准欧洲高端开源市场；Large 3 采用 Apache 2.0，Large 4 许可尚未公布。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Mistral Large 4 · 685B · 512K · 开放权重</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Amazon</h3>
+          <p style="color:#a6adba">Nova 2 系列覆盖文本、多模态与语音；Nova 2 Sonic 在 5 月升级，语音生成幻觉下降 88%，主打客服与实时对话，深度绑定 AWS Bedrock。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Nova 2 / Nova 2 Sonic · 闭源 · 云内集成</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Microsoft</h3>
+          <p style="color:#a6adba">Ignite 2026（11.18）一次发布七款 MAI 自研模型：MAI-Code-2 与 Code-2-Flash 面向智能体编程并接入 GitHub Copilot，MAI Cyber2 Flash 面向安全；12 月又推出支持 65 种语言的 MAI-Transcribe-2.5。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：MAI-Code-2 / MAI Cyber2 / MAI-Transcribe-2.5 · 闭源 · 成本优先</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">NVIDIA</h3>
+          <p style="color:#a6adba">Nemotron 3 Ultra / Omni / VoiceChat 于 3 月发布，面向智能体、全模态与语音；Nemotron 3.5 Decision 计划 12 月中发布，Nemotron 4 Super 预计 2027 年初。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Nemotron 3 系列 · 开放模型 · 软硬协同</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Cohere</h3>
+          <p style="color:#a6adba">Command 系列聚焦企业检索、RAG 与私有化部署，强调多语言与数据驻留，是金融、医疗与政企的常见备选。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Command 系列 · 闭源 / 私有部署</p>
+        </article>
+        <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
+          <h3 style="color:#fff">Ai2（Allen Institute）</h3>
+          <p style="color:#a6adba">Olmo 系列坚持「完全开放」：权重、训练数据与训练代码一并公开，是研究可复现性与开源治理的重要参照。</p>
+          <p class="small mt-8" style="color:#8c94a3">代表：Olmo 系列 · 完全开源</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 中国 -->
+  <section class="section section--paper2" id="china">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">03 / 中国</div>
+        <div>
+          <span class="eyebrow">China Labs</span>
+          <h2>中国：十五家实验室，双轨并进</h2>
+          <p>开源阵营用权重换生态，闭源阵营用产品与行业数据换场景；两类公司在 2026 年同时把「Agent 能力」写进旗舰定位。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal">
+          <h3>DeepSeek</h3>
+          <p>V4（9 月）以 100 万上下文、开源权重与昇腾生产级推理代码进入第一梯队；V4 Pro 于 8 月 13 日正式版上线，V4.1-Flash（9.9）采用 552B MoE（含 Engram 共 763B），把旗舰 Agent 能力压到 $0.27 / $1.10。</p>
+          <p class="small mt-8"><strong>关键词：</strong>开源权重 · 1M 上下文 · 极致性价比 · 国产算力适配</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>阿里巴巴 Qwen</h3>
+          <p>Qwen3.8（8.14）覆盖 270 亿稠密到 2.4 万亿 MoE：Max 为 2.4T 总参数 / 95B 激活，支持 100 万上下文，旗舰权重已开源。阿里累计开源 460 余个模型，衍生模型超 30 万个，全球下载超 30 亿次。</p>
+          <p class="small mt-8"><strong>关键词：</strong>全谱系开源 · 原生多模态 · 全球最大开源生态</p>
+        </article>
+        <article class="card reveal">
+          <h3>月之暗面 Kimi</h3>
+          <p>K3.1 Pro（10.24）面向企业级长程任务与 Agentic 编程，支持深度思考、函数调用与一小时级上下文缓存；K2.8 Preview（9.13）与 K2.7 Code（6.12）覆盖代码专项，K2.7 Code 定价 ¥6.5 / ¥27。</p>
+          <p class="small mt-8"><strong>关键词：</strong>长上下文 · 多智能体 · 部分权重开放</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>智谱 AI</h3>
+          <p>GLM-5.4（11.23）引入新架构并提出「泛 Coding」，覆盖游戏开发、视频、3D 建模与机械工程；GLM-5.3 已在政企私有化中广泛使用，权重开放、商用需授权。</p>
+          <p class="small mt-8"><strong>关键词：</strong>政企私有化 · 泛 Coding · 权重开放</p>
+        </article>
+        <article class="card reveal">
+          <h3>字节跳动 豆包</h3>
+          <p>Doubao-Seed-2.0（2.14）面向生产环境优化，包含 Pro、Lite、Mini 三款通用 Agent 模型与 Code 模型；Pro 对标 GPT-5.2 与 Gemini 3 Pro，依托火山方舟对外服务。</p>
+          <p class="small mt-8"><strong>关键词：</strong>Agent 原生 · 多模态 · 云与内容生态</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>百度 文心</h3>
+          <p>文心 5.0 正式版（1.22）为 2.4 万亿参数原生全模态模型，统一建模文本、图像、音频与视频，支持多模态理解与生成；个人入口为文心 App，企业通过千帆平台调用。</p>
+          <p class="small mt-8"><strong>关键词：</strong>2.4T · 原生全模态 · 千帆生态</p>
+        </article>
+        <article class="card reveal">
+          <h3>腾讯 混元</h3>
+          <p>Hy3（7.6）在同尺寸模型中强调性价比，能力对标 2—5 倍参数旗舰，已接入 WorkBuddy / CodeBuddy、元宝、ima；Hy4（11.4）进一步开源权重并推出 Hy4 Flash。</p>
+          <p class="small mt-8"><strong>关键词：</strong>产品集成 · 办公与编程 · 开源推进</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>MiniMax</h3>
+          <p>M4（12.3）为新一代原生多模态旗舰，重点强化长程编程，并展示芯片设计、3D 建模、视频制作等专业场景；训练与推理强调国产算力适配。</p>
+          <p class="small mt-8"><strong>关键词：</strong>原生多模态 · 长程编程 · 国产算力</p>
+        </article>
+        <article class="card reveal">
+          <h3>阶跃星辰 StepFun</h3>
+          <p>Step 5（12.1）面向 AI 编程、软件工程与专业知识工作，AA 智能指数达到 40，单任务加权平均 API 成本较预览版下降 36%，主打「高智能、低 Token」。</p>
+          <p class="small mt-8"><strong>关键词：</strong>编程与专业工作 · 推理效率 · 成本下降</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>科大讯飞 星火</h3>
+          <p>星火 X2.6（10.26）支持 100 万上下文与纯端侧、端云协同、纯云三种执行模式；首次基于全国产算力实现代码与智能体能力突破。</p>
+          <p class="small mt-8"><strong>关键词：</strong>全国产算力 · 端云协同 · 1M 上下文</p>
+        </article>
+        <article class="card reveal">
+          <h3>小米 MiMo</h3>
+          <p>MiMo-V2-Pro 总参数超 1 万亿、激活 42B，支持 1M 上下文，AA 综合智能全球第八、国内第二；MiMo-V2.5 为 310B 稀疏 MoE（15B 激活），原生视觉与音频；V2.6-Pro 已公布按缓存命中区分的 API 价格。</p>
+          <p class="small mt-8"><strong>关键词：</strong>端侧与车机 · 全模态 · 高性价比</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>华为 盘古</h3>
+          <p>盘古大模型坚持昇腾原生与行业化路线，覆盖政务、矿山、气象、制造等场景，以私有化与行业模型为主要交付形态。</p>
+          <p class="small mt-8"><strong>关键词：</strong>昇腾原生 · 行业模型 · 私有化</p>
+        </article>
+        <article class="card reveal">
+          <h3>商汤 日日新</h3>
+          <p>SenseNova 系列以多模态与行业方案见长，覆盖金融、医疗、汽车与城市治理，强调模型与算力基础设施一体化交付。</p>
+          <p class="small mt-8"><strong>关键词：</strong>多模态 · 行业方案 · 算力一体</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h3>零一万物</h3>
+          <p>Yi 系列在 2026 年更多转向企业应用与垂直场景（金融、政务、出海），通用基座迭代节奏放缓，重心转向行业交付。</p>
+          <p class="small mt-8"><strong>关键词：</strong>垂直行业 · 企业应用 · 应用层转型</p>
+        </article>
+        <article class="card reveal">
+          <h3>百川智能</h3>
+          <p>百川大模型聚焦医疗等垂直领域，以行业模型与私有化部署为主要方向，通用基座迭代节奏放缓。</p>
+          <p class="small mt-8"><strong>关键词：</strong>医疗垂直 · 行业模型 · 私有化</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 对比 -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">04 / 对比</div>
+        <div>
+          <span class="eyebrow">Comparison</span>
+          <h2>六款旗舰，四层对比</h2>
+          <p>先看单款档案，再看规格、价格与能力矩阵。所有「—」表示官方未披露统一数值，采购前需以合同与实测为准。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="spec-head">
+            <h3 style="margin:0">Claude Fable 5.2</h3>
+            <span class="chip chip--blue">AA 65.0</span>
+          </div>
+          <p class="small mt-8">Anthropic 的闭源旗舰，与 Mythos 5.2 同期发布，主打长周期、高难度的技术工作。</p>
+          <ul class="small mt-8">
+            <li>上下文 100 万；文本 + 图像；输出上限未公开</li>
+            <li>价格 $10 / $50 每百万 Token；缓存与批量价未公开</li>
+            <li>FrontierCode 2.0 50.2%，当前智能体编程最高分</li>
+          </ul>
+          <p class="small mt-8"><b>适合：</b>多文件重构、跨库迁移、高价值代码审查。<br /><b>边界：</b>单价最高；闭源，不能私有化；仅 Anthropic 模型。</p>
+        </article>
+
+        <article class="card reveal" data-delay="1">
+          <div class="spec-head">
+            <h3 style="margin:0">GPT-6.3 Astra</h3>
+            <span class="chip chip--blue">AA 62.0</span>
+          </div>
+          <p class="small mt-8">OpenAI 当前主力（2026.12.11 取代 6.2），在编程、视觉设计与专业工作上明显改进，并首次直接感知音频与动作；Sol 面向高频通用场景。</p>
+          <ul class="small mt-8">
+            <li>上下文 105 万（输入 92.2 万 / 输出 12.8 万）；文本 + 图像 + 音频 + 视频；知识截止 2026.05</li>
+            <li>价格 $8 / $40 每百万 Token（缓存输入 $0.40），与 GPT-6.2 Astra 同价</li>
+            <li>Responses API 提供 video_read 工具；持久模式单回合最长 24 小时</li>
+            <li>与 Codex、Copilot、Foundry 等入口深度集成</li>
+          </ul>
+          <p class="small mt-8"><b>适合：</b>通用专业工作、计算机操作、企业既有 OpenAI 栈。<br /><b>边界：</b>上下文短于 Gemini / Claude；参数与训练细节未公开。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="spec-head">
+            <h3 style="margin:0">Gemini 4 Pro</h3>
+            <span class="chip chip--blue">AA 62.0</span>
+          </div>
+          <p class="small mt-8">Google 的多模态旗舰，Carbon / Argon / Neon / Hydrogen 覆盖不同成本与能力档位。</p>
+          <ul class="small mt-8">
+            <li>上下文 200 万；原生全模态（文本 / 图像 / 音频 / 视频）</li>
+            <li>价格 $1.25 / $10 每百万 Token；档位间差异较大</li>
+            <li>Antigravity 承接 Agent 与开发入口，深度绑定 Google Cloud</li>
+          </ul>
+          <p class="small mt-8"><b>适合：</b>超长文档、视频理解、多模态 Agent。<br /><b>边界：</b>企业治理与区域可用性存在差异；Neon / Hydrogen 分数与价格不同。</p>
+        </article>
+
+        <article class="card reveal" data-delay="1">
+          <div class="spec-head">
+            <h3 style="margin:0">DeepSeek-V4.1-Flash</h3>
+            <span class="chip chip--green">开源</span>
+          </div>
+          <p class="small mt-8">DeepSeek 的开源主力，用稀疏 MoE 与 Engram 记忆结构把旗舰 Agent 能力压到极低价格。</p>
+          <ul class="small mt-8">
+            <li>552B MoE；含 Engram 共 763B；上下文 100 万；文本</li>
+            <li>价格 $0.27 / $1.10 每百万 Token；权重与推理代码开源</li>
+            <li>适配昇腾等国产算力，强调私有化与生产级推理</li>
+          </ul>
+          <p class="small mt-8"><b>适合：</b>成本敏感 Agent、私有化、国产算力集群。<br /><b>边界：</b>前沿推理与多模态弱于闭源旗舰；需自行承担合规与运维。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="spec-head">
+            <h3 style="margin:0">Qwen3.8-Max</h3>
+            <span class="chip chip--green">开源</span>
+          </div>
+          <p class="small mt-8">阿里通义千问的旗舰，2.4 万亿总参数、950 亿激活，旗舰权重同步开源。</p>
+          <ul class="small mt-8">
+            <li>2.4T 总参数 / 95B 激活；上下文 100 万；原生多模态</li>
+            <li>价格 $1.20 / $6 每百万 Token；另有 27B 稠密与小尺寸版本</li>
+            <li>460+ 开源模型、30 万+ 衍生模型、30 亿+ 全球下载</li>
+          </ul>
+          <p class="small mt-8"><b>适合：</b>中文场景、全谱系选型、私有化与端云协同。<br /><b>边界：</b>2.4T 自托管门槛高；小尺寸与 Max 存在能力差距。</p>
+        </article>
+
+        <article class="card reveal" data-delay="1">
+          <div class="spec-head">
+            <h3 style="margin:0">Kimi K3.1 Pro</h3>
+            <span class="chip chip--orange">部分开放</span>
+          </div>
+          <p class="small mt-8">月之暗面的企业级旗舰，面向长程任务与 Agentic 编程，强调上下文缓存与多智能体协同。</p>
+          <ul class="small mt-8">
+            <li>上下文 100 万；文本 + 图像；支持深度思考与函数调用</li>
+            <li>价格 $3 / $15 每百万 Token；K2.7 Code 为 ¥6.5 / ¥27</li>
+            <li>一小时级上下文缓存，适合连续多轮 Agent 会话</li>
+          </ul>
+          <p class="small mt-8"><b>适合：</b>长程任务、多智能体、缓存友好的连续会话。<br /><b>边界：</b>价格处于中高档；工具生态与社区规模小于头部。</p>
+        </article>
+      </div>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">规格与架构</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">实验室</th><th scope="col">总参数</th><th scope="col">激活参数</th><th scope="col">上下文</th><th scope="col">模态</th><th scope="col">许可</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Fable 5.2</strong><a class="fn" href="sources.html#src-11" title="来源 11">[11]</a></td><td>Anthropic</td><td>—</td><td>—</td><td>100 万</td><td>文本 + 图像</td><td>闭源</td></tr>
+            <tr><td><strong>GPT-6.3 Astra</strong><a class="fn" href="sources.html#src-220" title="来源 220">[220]</a></td><td>OpenAI</td><td>—</td><td>—</td><td>105 万</td><td>文本 + 图像 + 音频 + 视频</td><td>闭源</td></tr>
+            <tr><td><strong>Gemini 4 Pro</strong></td><td>Google</td><td>—</td><td>—</td><td>200 万</td><td>原生全模态</td><td>闭源</td></tr>
+            <tr><td><strong>Grok 4.7</strong><a class="fn" href="sources.html#src-93" title="来源 93">[93]</a></td><td>xAI</td><td>—</td><td>—</td><td>50 万</td><td>文本 + 图像</td><td>闭源</td></tr>
+            <tr><td><strong>Mistral Large 4</strong><a class="fn" href="sources.html#src-94" title="来源 94">[94]</a></td><td>Mistral</td><td>685B</td><td>—</td><td>51.2 万</td><td>文本</td><td>开放权重</td></tr>
+            <tr><td><strong>DeepSeek-V4.1-Flash</strong><a class="fn" href="sources.html#src-19" title="来源 19">[19]</a></td><td>DeepSeek</td><td>552B（含 Engram 763B）</td><td>—</td><td>100 万</td><td>文本</td><td>开源</td></tr>
+            <tr><td><strong>Qwen3.8-Max</strong><a class="fn" href="sources.html#src-18" title="来源 18">[18]</a></td><td>阿里巴巴</td><td>2.4T</td><td>95B</td><td>100 万</td><td>原生多模态</td><td>开源</td></tr>
+            <tr><td><strong>Kimi K3.1 Pro</strong><a class="fn" href="sources.html#src-19" title="来源 19">[19]</a></td><td>月之暗面</td><td>—</td><td>—</td><td>100 万</td><td>文本 + 图像</td><td>部分开放</td></tr>
+            <tr><td><strong>GLM-5.4</strong><a class="fn" href="sources.html#src-99" title="来源 99">[99]</a></td><td>智谱</td><td>—</td><td>—</td><td>20 万</td><td>文本</td><td>开放权重</td></tr>
+            <tr><td><strong>文心 5.0</strong><a class="fn" href="sources.html#src-97" title="来源 97">[97]</a></td><td>百度</td><td>2.4T</td><td>—</td><td>—</td><td>原生全模态</td><td>闭源</td></tr>
+            <tr><td><strong>混元 Hy4</strong><a class="fn" href="sources.html#src-98" title="来源 98">[98]</a></td><td>腾讯</td><td>—</td><td>—</td><td>—</td><td>文本</td><td>开源推进</td></tr>
+            <tr><td><strong>MiMo-V2-Pro</strong><a class="fn" href="sources.html#src-102" title="来源 102">[102]</a></td><td>小米</td><td>&gt;1T</td><td>42B</td><td>100 万</td><td>文本 + 视觉 + 音频</td><td>闭源 API</td></tr>
+            <tr><td><strong>MiMo-V2.5</strong><a class="fn" href="sources.html#src-103" title="来源 103">[103]</a></td><td>小米</td><td>310B</td><td>15B</td><td>100 万</td><td>原生全模态</td><td>未公开</td></tr>
+            <tr><td><strong>Step 5</strong></td><td>阶跃星辰</td><td>—</td><td>—</td><td>—</td><td>文本</td><td>闭源</td></tr>
+            <tr><td><strong>星火 X2.6</strong></td><td>科大讯飞</td><td>—</td><td>—</td><td>100 万</td><td>文本 + 语音</td><td>闭源</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">参数与上下文来自厂商发布与文档；闭源模型多不披露参数规模，MiMo-V2.5 的训练数据为 48T Token。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">价格与成本</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">输入 $/M</th><th scope="col">输出 $/M</th><th scope="col">缓存命中</th><th scope="col">10 万输入 + 2 万输出</th><th scope="col">备注</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Fable 5.2</strong><a class="fn" href="sources.html#src-64" title="来源 64">[64]</a></td><td>$10</td><td>$50</td><td>—</td><td>约 $2.00</td><td>高端定价，长任务按 Token 放大</td></tr>
+            <tr><td><strong>GPT-6.3 Astra</strong><a class="fn" href="sources.html#src-220" title="来源 220">[220]</a></td><td>$8</td><td>$40</td><td>$0.40</td><td>约 $1.60</td><td>与 GPT-6.2 Astra 同价</td></tr>
+            <tr><td><strong>Gemini 4 Pro</strong></td><td>$1.25</td><td>$10</td><td>—</td><td>约 $0.33</td><td>不同档位价格差异大</td></tr>
+            <tr><td><strong>Grok 4.7</strong></td><td>$2</td><td>$6</td><td>—</td><td>约 $0.32</td><td>输出单价较低</td></tr>
+            <tr><td><strong>DeepSeek-V4.1-Flash</strong><a class="fn" href="sources.html#src-19" title="来源 19">[19]</a></td><td>$0.27</td><td>$1.10</td><td>—</td><td>约 $0.05</td><td>当前旗舰档最低价之一</td></tr>
+            <tr><td><strong>Qwen3.8-Max</strong></td><td>$1.20</td><td>$6</td><td>—</td><td>约 $0.24</td><td>小尺寸版本成本更低</td></tr>
+            <tr><td><strong>Kimi K3.1 Pro</strong></td><td>$3</td><td>$15</td><td>—</td><td>约 $0.60</td><td>缓存可显著降低长会话成本</td></tr>
+            <tr><td><strong>GLM-5.4</strong></td><td>约 $0.8</td><td>约 $3.2</td><td>—</td><td>约 $0.14</td><td>政企合约价另计</td></tr>
+            <tr><td><strong>Mistral Large 4</strong></td><td>—</td><td>—</td><td>—</td><td>—</td><td>开放权重，可自托管</td></tr>
+            <tr><td><strong>文心 5.0</strong></td><td>—</td><td>—</td><td>—</td><td>—</td><td>千帆按合约计价</td></tr>
+            <tr><td><strong>混元 Hy4</strong></td><td>—</td><td>—</td><td>—</td><td>—</td><td>开源后可自托管</td></tr>
+            <tr><td><strong>MiMo-V2.6-Pro</strong></td><td>¥3</td><td>—</td><td>¥0.025</td><td>—</td><td>缓存命中价极低</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">示例按「10 万输入 + 2 万输出」估算，仅用于横向感受量级；实际账单还受缓存、批量折扣、推理档位与失败重试影响。价格以各厂商官方定价页与 2026 年 12 月公开汇总为准（来源 19、64、220、222）。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">能力矩阵</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">编程 / Agent</th><th scope="col">推理</th><th scope="col">多模态</th><th scope="col">长上下文</th><th scope="col">工具生态</th><th scope="col">中文</th><th scope="col">私有化</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Fable 5.2</strong></td><td>5</td><td>5</td><td>3</td><td>4</td><td>4</td><td>3</td><td>1</td></tr>
+            <tr><td><strong>GPT-6.3 Astra</strong></td><td>4</td><td>4</td><td>4</td><td>3</td><td>5</td><td>3</td><td>1</td></tr>
+            <tr><td><strong>Gemini 4 Pro</strong></td><td>4</td><td>4</td><td>5</td><td>5</td><td>4</td><td>3</td><td>1</td></tr>
+            <tr><td><strong>Grok 4.7</strong></td><td>3</td><td>4</td><td>3</td><td>2</td><td>3</td><td>2</td><td>1</td></tr>
+            <tr><td><strong>Mistral Large 4</strong></td><td>3</td><td>3</td><td>2</td><td>3</td><td>3</td><td>2</td><td>5</td></tr>
+            <tr><td><strong>DeepSeek-V4.1-Flash</strong></td><td>4</td><td>4</td><td>2</td><td>5</td><td>3</td><td>5</td><td>5</td></tr>
+            <tr><td><strong>Qwen3.8-Max</strong></td><td>4</td><td>4</td><td>5</td><td>5</td><td>4</td><td>5</td><td>5</td></tr>
+            <tr><td><strong>Kimi K3.1 Pro</strong></td><td>4</td><td>4</td><td>3</td><td>5</td><td>3</td><td>5</td><td>3</td></tr>
+            <tr><td><strong>GLM-5.4</strong></td><td>3</td><td>3</td><td>2</td><td>2</td><td>3</td><td>5</td><td>5</td></tr>
+            <tr><td><strong>文心 5.0</strong></td><td>3</td><td>3</td><td>5</td><td>3</td><td>3</td><td>5</td><td>3</td></tr>
+            <tr><td><strong>混元 Hy4</strong></td><td>3</td><td>3</td><td>2</td><td>2</td><td>3</td><td>5</td><td>4</td></tr>
+            <tr><td><strong>MiMo-V2-Pro</strong></td><td>3</td><td>3</td><td>5</td><td>5</td><td>3</td><td>5</td><td>3</td></tr>
+            <tr><td><strong>Step 5</strong></td><td>4</td><td>4</td><td>2</td><td>3</td><td>2</td><td>5</td><td>2</td></tr>
+            <tr><td><strong>星火 X2.6</strong></td><td>3</td><td>3</td><td>3</td><td>5</td><td>2</td><td>5</td><td>4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">评分为编辑评估（0—5），依据公开基准、厂商资料与实测反馈，非官方排名；仅用于初筛，最终以自有任务验证为准。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">获取方式与部署</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">公开 API</th><th scope="col">私有化部署</th><th scope="col">国产算力</th><th scope="col">微调 / LoRA</th><th scope="col">合规备注</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Fable 5.2</strong></td><td>是</td><td>否</td><td>否</td><td>否</td><td>数据出境需评估</td></tr>
+            <tr><td><strong>GPT-6.3 Astra</strong></td><td>是</td><td>否</td><td>否</td><td>有限</td><td>数据出境需评估</td></tr>
+            <tr><td><strong>Gemini 4 Pro</strong></td><td>是</td><td>否</td><td>否</td><td>有限</td><td>区域可用性存在差异</td></tr>
+            <tr><td><strong>Grok 4.7</strong></td><td>是</td><td>否</td><td>否</td><td>否</td><td>数据出境需评估</td></tr>
+            <tr><td><strong>Mistral Large 4</strong></td><td>是</td><td>是（开放权重）</td><td>部分</td><td>是</td><td>Large 4 许可待公布</td></tr>
+            <tr><td><strong>DeepSeek-V4.1-Flash</strong></td><td>是</td><td>是</td><td>是（昇腾）</td><td>是</td><td>开源许可，需安全审查</td></tr>
+            <tr><td><strong>Qwen3.8-Max</strong></td><td>是</td><td>是</td><td>是</td><td>是</td><td>开源许可，生态成熟</td></tr>
+            <tr><td><strong>Kimi K3.1 Pro</strong></td><td>是</td><td>部分</td><td>部分</td><td>部分</td><td>部分权重开放</td></tr>
+            <tr><td><strong>GLM-5.4</strong></td><td>是</td><td>是</td><td>是</td><td>是</td><td>商用需单独授权</td></tr>
+            <tr><td><strong>文心 5.0</strong></td><td>是</td><td>部分</td><td>是</td><td>是</td><td>国内备案与行业资质齐全</td></tr>
+            <tr><td><strong>混元 Hy4</strong></td><td>是</td><td>开源推进</td><td>是</td><td>是</td><td>开源后核对具体许可</td></tr>
+            <tr><td><strong>MiMo-V2-Pro</strong></td><td>是</td><td>否</td><td>部分</td><td>部分</td><td>端侧与车机生态为主</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">「有限」表示仅特定版本、地区或企业合约支持；「部分」表示需与厂商单独确认。私有化与微调还要评估权重许可、算力适配与运维成本。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">多模态与 Agent 能力</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">图像输入</th><th scope="col">音频输入</th><th scope="col">视频输入</th><th scope="col">图像 / 视频生成</th><th scope="col">计算机操作</th><th scope="col">MCP / 工具调用</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Claude Fable 5.2</strong></td><td>是</td><td>否</td><td>否</td><td>否</td><td>是</td><td>是</td></tr>
+            <tr><td><strong>GPT-6.3 Astra</strong></td><td>是</td><td>是</td><td>部分</td><td>是</td><td>是</td><td>是</td></tr>
+            <tr><td><strong>Gemini 4 Pro</strong></td><td>是</td><td>是</td><td>是</td><td>是</td><td>是</td><td>是</td></tr>
+            <tr><td><strong>Grok 4.7</strong></td><td>是</td><td>部分</td><td>部分</td><td>是</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>Mistral Large 4</strong></td><td>否</td><td>否</td><td>否</td><td>否</td><td>否</td><td>是</td></tr>
+            <tr><td><strong>DeepSeek-V4.1-Flash</strong></td><td>否</td><td>否</td><td>否</td><td>否</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>Qwen3.8-Max</strong></td><td>是</td><td>是</td><td>是</td><td>是</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>Kimi K3.1 Pro</strong></td><td>是</td><td>部分</td><td>部分</td><td>否</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>GLM-5.4</strong></td><td>部分</td><td>否</td><td>否</td><td>部分</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>文心 5.0</strong></td><td>是</td><td>是</td><td>是</td><td>是</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>混元 Hy4</strong></td><td>部分</td><td>部分</td><td>部分</td><td>部分</td><td>部分</td><td>是</td></tr>
+            <tr><td><strong>MiMo-V2-Pro</strong></td><td>是</td><td>是</td><td>是</td><td>是</td><td>部分</td><td>是</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">「部分」表示仅在特定版本、产品入口或第三方 Harness 中支持；模型 API 能力与消费级产品能力可能不同，接入前需按官方文档核对。</p>
+
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">模型家族谱系</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">实验室</th><th scope="col">旗舰</th><th scope="col">轻量 / 快速</th><th scope="col">专项 / 开源</th><th scope="col">策略</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>OpenAI</strong></td><td>GPT-6.3 Astra / Sol</td><td>GPT-6.1 Terra</td><td>GPT-6 / Codex</td><td>闭源</td></tr>
+            <tr><td><strong>Anthropic</strong></td><td>Fable 5.2 / Mythos 5.2</td><td>Sonnet 5.5</td><td>Opus 5.5 / Haiku</td><td>闭源</td></tr>
+            <tr><td><strong>Google</strong></td><td>Gemini 4 Pro / Neon</td><td>Carbon / Hydrogen</td><td>Gemma 4 / Antigravity</td><td>闭源 + 开源</td></tr>
+            <tr><td><strong>Meta</strong></td><td>Muse Spark Open</td><td>Muse Glimmer</td><td>Llama 4 Scout / Maverick</td><td>开源为主</td></tr>
+            <tr><td><strong>xAI</strong></td><td>Grok 4.7</td><td>Grok 4.5</td><td>Grok 4.6（在研）</td><td>闭源</td></tr>
+            <tr><td><strong>Mistral</strong></td><td>Mistral Large 4</td><td>Medium / Small 档</td><td>Large 3 / Codestral</td><td>开放权重</td></tr>
+            <tr><td><strong>Amazon</strong></td><td>Nova 2 Pro</td><td>Nova 2 轻量档</td><td>Nova 2 Sonic</td><td>闭源</td></tr>
+            <tr><td><strong>Microsoft</strong></td><td>MAI 系列</td><td>MAI-Code-2 Flash</td><td>MAI Cyber2 / Transcribe</td><td>闭源</td></tr>
+            <tr><td><strong>NVIDIA</strong></td><td>Nemotron 3 Ultra</td><td>Nano 档</td><td>Nemotron 3 Omni / VoiceChat</td><td>开放模型</td></tr>
+            <tr><td><strong>Cohere</strong></td><td>Command</td><td>Command Light</td><td>Embed / Rerank</td><td>闭源</td></tr>
+            <tr><td><strong>Ai2</strong></td><td>Olmo</td><td>Olmo Small</td><td>Molmo</td><td>全开放</td></tr>
+            <tr><td><strong>DeepSeek</strong></td><td>V4 / V4 Pro</td><td>V4.1-Flash</td><td>R 系列 / Coder</td><td>开源</td></tr>
+            <tr><td><strong>阿里巴巴</strong></td><td>Qwen3.8-Max</td><td>Qwen3.8 小尺寸</td><td>Qwen3.8-27B / Coder</td><td>开源</td></tr>
+            <tr><td><strong>月之暗面</strong></td><td>Kimi K3.1 Pro</td><td>Kimi K3</td><td>K2.7 Code / K2.8</td><td>部分开放</td></tr>
+            <tr><td><strong>智谱</strong></td><td>GLM-5.4</td><td>GLM-5.3 轻量版</td><td>GLM-5.3 / CogVideo</td><td>开放权重</td></tr>
+            <tr><td><strong>字节跳动</strong></td><td>豆包 2.0 Pro</td><td>豆包 2.0 Lite / Mini</td><td>豆包 Code / Seed</td><td>闭源</td></tr>
+            <tr><td><strong>百度</strong></td><td>文心 5.0</td><td>文心 Speed / Lite</td><td>文心快码 Comate</td><td>闭源</td></tr>
+            <tr><td><strong>腾讯</strong></td><td>混元 Hy4</td><td>Hy4 Flash</td><td>Hy3 / 混元图像</td><td>开源推进</td></tr>
+            <tr><td><strong>MiniMax</strong></td><td>MiniMax M4</td><td>M4 轻量档</td><td>海螺视频 / 语音</td><td>部分开放</td></tr>
+            <tr><td><strong>阶跃星辰</strong></td><td>Step 5</td><td>Step 5 轻量档</td><td>Step-Audio</td><td>闭源</td></tr>
+            <tr><td><strong>科大讯飞</strong></td><td>星火 X2.6</td><td>星火 Lite</td><td>星火语音 / 端侧</td><td>闭源</td></tr>
+            <tr><td><strong>小米</strong></td><td>MiMo-V2-Pro</td><td>MiMo-V2.5</td><td>V2-Omni / V2.6-Pro</td><td>闭源 API</td></tr>
+            <tr><td><strong>华为</strong></td><td>盘古行业模型</td><td>盘古轻量版</td><td>盘古气象 / 矿山</td><td>闭源</td></tr>
+            <tr><td><strong>商汤</strong></td><td>日日新 SenseNova</td><td>SenseNova 轻量版</td><td>多模态行业模型</td><td>闭源</td></tr>
+            <tr><td><strong>零一万物</strong></td><td>Yi 系列</td><td>Yi 轻量版</td><td>企业垂直模型</td><td>闭源</td></tr>
+            <tr><td><strong>百川智能</strong></td><td>百川系列</td><td>百川轻量版</td><td>医疗 / 金融垂直</td><td>闭源</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">家族命名以官方为准；「轻量版」「轻量档」表示厂商未公布统一子型号名称。专项模型仅列代表性方向，不代表完整产品线。</p>
+    </div>
+  </section>
+
+  <!-- 05 开源 -->
+  <section class="section section--paper2" id="open">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">05 / 开源</div>
+        <div>
+          <span class="eyebrow">Open Weights</span>
+          <h2>开源版图：权重、许可与生态</h2>
+          <p>「开源」在 2026 年有不同含义：有的开放权重与推理代码，有的连训练数据一并开放；商用前必须核对许可条款。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">家族</th><th scope="col">实验室</th><th scope="col">开放程度</th><th scope="col">代表模型</th><th scope="col">生态位置</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Qwen</strong></td><td>阿里巴巴</td><td>旗舰 + 小尺寸全开源</td><td>Qwen3.8-Max / 27B</td><td>全球下载与衍生模型第一</td></tr>
+            <tr><td><strong>DeepSeek</strong></td><td>DeepSeek</td><td>权重 + 推理代码开源</td><td>V4 / V4.1-Flash</td><td>低成本 Agent 与私有化首选</td></tr>
+            <tr><td><strong>GLM</strong></td><td>智谱</td><td>权重开放，商用需授权</td><td>GLM-5.3 / 5.4</td><td>政企与国产化部署</td></tr>
+            <tr><td><strong>Kimi</strong></td><td>月之暗面</td><td>部分权重开放</td><td>K3 / K3.1</td><td>长上下文与 Agent</td></tr>
+            <tr><td><strong>Muse</strong></td><td>Meta</td><td>开放权重，自定义许可</td><td>Muse Spark Open / Glimmer</td><td>西方开源生态接棒 Llama</td></tr>
+            <tr><td><strong>Gemma</strong></td><td>Google</td><td>开放权重</td><td>Gemma 4</td><td>端侧与小模型生态</td></tr>
+            <tr><td><strong>Mistral</strong></td><td>Mistral</td><td>Large 3 Apache 2.0；Large 4 待定</td><td>Large 3 / Large 4</td><td>欧洲开放权重旗舰</td></tr>
+            <tr><td><strong>Nemotron</strong></td><td>NVIDIA</td><td>开放模型</td><td>Nemotron 3 Ultra / Omni</td><td>软硬协同与行业模型</td></tr>
+            <tr><td><strong>Olmo</strong></td><td>Ai2</td><td>权重 + 数据 + 代码全开放</td><td>Olmo 系列</td><td>研究可复现性标杆</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small mt-16">常见限制包括：月活或营收门槛、禁止用于训练竞争模型、商用需单独授权、仅限研究用途。部署前应由法务与安全团队共同核对。</p>
+    </div>
+  </section>
+
+  <!-- 06 选型 -->
+  <section class="section" id="select">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">06 / 选型</div>
+        <div>
+          <span class="eyebrow">Selection</span>
+          <h2>按任务选模型，而不是按榜单</h2>
+          <p>榜单第一只在特定任务与配置下成立。选型应从任务、数据、成本与合规四个约束出发。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">需求</th><th scope="col">优先考虑</th><th scope="col">备选</th><th scope="col">关键判断</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>智能体编程</strong></td><td>Claude Fable 5.2 / Opus 5.5、GPT-6.3 Astra、Kimi K3.1 Pro</td><td>DeepSeek-V4.1、Qwen3.8、GLM-5.4</td><td>看自家仓库的修复率、测试通过率与人工介入次数</td></tr>
+            <tr><td><strong>超长文档 / 代码库</strong></td><td>Gemini 4 Pro（200 万）、Claude（100 万）、Qwen3.8（100 万）</td><td>Kimi K3.1、DeepSeek-V4</td><td>长上下文能力与「有效召回」是两件事，需实测</td></tr>
+            <tr><td><strong>多模态理解与生成</strong></td><td>Gemini 4、文心 5.0、MiMo-V2.5</td><td>Qwen3.8、豆包 2.0、MiniMax M4</td><td>区分「原生多模态」与「拼接式多模态」</td></tr>
+            <tr><td><strong>低成本高并发</strong></td><td>DeepSeek-V4.1-Flash、Qwen3.8、GLM-5.4</td><td>GPT-6.2 Sol、Gemini 4 Carbon</td><td>按有效任务成本算，不只看单价</td></tr>
+            <tr><td><strong>私有化 / 信创</strong></td><td>Qwen、DeepSeek、GLM、盘古、星火</td><td>MiMo、MiniMax</td><td>权重许可、国产算力适配、交付能力</td></tr>
+            <tr><td><strong>中文与合规</strong></td><td>豆包、文心、混元、Qwen</td><td>Kimi、GLM、星火</td><td>备案、数据驻留、内容安全与行业资质</td></tr>
+            <tr><td><strong>端侧 / 车机</strong></td><td>MiMo、Gemma 4、Qwen 小尺寸</td><td>星火端侧、MiniMax</td><td>延迟、内存占用、离线能力</td></tr>
+            <tr><td><strong>企业知识库 / RAG</strong></td><td>Claude、Gemini、Command</td><td>Qwen、GLM、DeepSeek</td><td>检索质量、引用可追溯、权限隔离</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note reveal mt-24">
+        <span class="note__ico">i</span>
+        <div><b>选型五问：</b>任务能否被自动验收？数据能否出境或上云？峰值并发与单位成本是多少？需要多长的上下文？出问题谁负责、如何回滚？五个问题答完，候选通常只剩两三个。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 计算器 -->
+  <section class="section section--paper2" id="calculator">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">07 / 计算器</div>
+        <div>
+          <span class="eyebrow">Cost Calculator</span>
+          <h2>按用量估算月成本</h2>
+          <p>输入每月输入与输出 Token 量，横向比较各模型账单。仅计模型 API 费用，不含工具调用、人工接管与基础设施。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel reveal">
+          <div class="panel__head">
+            <h3>用量输入</h3>
+            <span>单位：百万 Token / 月</span>
+          </div>
+          <label class="field">
+            <span>每月输入 Token</span>
+            <input id="calc-in" type="number" min="0" step="1" inputmode="decimal" value="100" />
+          </label>
+          <label class="field">
+            <span>每月输出 Token</span>
+            <input id="calc-out" type="number" min="0" step="1" inputmode="decimal" value="20" />
+          </label>
+          <div class="calc-presets">
+            <button type="button" class="calc-preset" data-in="200" data-out="50">客服型</button>
+            <button type="button" class="calc-preset" data-in="300" data-out="80">编程型</button>
+            <button type="button" class="calc-preset" data-in="1000" data-out="200">长文档型</button>
+          </div>
+          <p class="small mt-16">预设仅代表典型用量结构：客服输出短、调用频；编程输出长、上下文大；长文档输入极大。</p>
+        </div>
+        <div class="panel reveal" data-delay="1">
+          <div class="panel__head">
+            <h3>估算结果</h3>
+            <span>美元 / 月</span>
+          </div>
+          <div class="calc-result">
+            <div class="calc-stat"><b id="calc-min">—</b><small>最低月成本</small></div>
+            <div class="calc-stat"><b id="calc-max">—</b><small>最高月成本</small></div>
+            <div class="calc-stat"><b id="calc-ratio">—</b><small>最高 / 最低</small></div>
+          </div>
+          <p class="small mt-16">按公开标价线性估算，未计缓存命中、批量折扣、推理档位与失败重试；实际账单可能显著不同。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap mt-24 reveal">
+        <table>
+          <thead>
+            <tr><th scope="col">模型</th><th scope="col">输入 $/M</th><th scope="col">输出 $/M</th><th scope="col">月成本</th><th scope="col">年成本</th></tr>
+          </thead>
+          <tbody id="calc-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 趋势 -->
+  <section class="section" id="outlook">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-head__idx">08 / 判断</div>
+        <div>
+          <span class="eyebrow">Outlook 2027</span>
+          <h2>六个判断</h2>
+        </div>
+      </div>
+
+      <div class="tl reveal">
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 架构</div>
+          <h4>稀疏 MoE 与混合注意力成为默认</h4>
+          <p>万亿总参数、百亿级激活、混合注意力与线性层组合，将继续压低单位 Token 成本；稠密小模型则在端侧复苏。</p>
+        </div>
+        <div class="tl-item" data-tone="orange">
+          <div class="tl-date">2027 · 上下文</div>
+          <h4>100 万上下文从卖点变成基础设施</h4>
+          <p>竞争转向「有效召回」、缓存命中率与长程一致性；上下文工程与检索仍决定实际效果。</p>
+        </div>
+        <div class="tl-item" data-tone="green">
+          <div class="tl-date">2027 · 开源</div>
+          <h4>开源与闭源的差距压缩到 3—6 个月</h4>
+          <p>Qwen、DeepSeek、GLM、Kimi 与 Muse 形成多极开源生态；许可与合规将成为比能力更重要的选型变量。</p>
+        </div>
+        <div class="tl-item" data-tone="blue">
+          <div class="tl-date">2027 · 能力</div>
+          <h4>后训练与 Agent 环境成为护城河</h4>
+          <p>预训练数据红利递减，差异化来自强化学习环境、工具生态、长程记忆与缺口弥补能力。</p>
+        </div>
+        <div class="tl-item" data-tone="orange">
+          <div class="tl-date">2027 · 商业</div>
+          <h4>模型公司转向全栈与行业交付</h4>
+          <p>单纯卖 Token 的毛利承压，厂商向云、编程工具、行业解决方案与端侧授权延伸。</p>
+        </div>
+        <div class="tl-item" data-tone="green">
+          <div class="tl-date">2027 · 新前沿</div>
+          <h4>世界模型、持续学习与端侧智能</h4>
+          <p>视频生成、具身智能与个人端侧模型将复制语言模型的路线：先惊艳，再降本，最后嵌入日常。</p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        「最聪明的不一定最赚钱。2026 年的竞争，是把前沿能力压缩进可负担的每百万 Token 价格里。」
+        <cite>本刊观察</cite>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">AI 前沿观察 · 2026</div>
+        <p>一份独立的公开信息汇编，聚焦人工智能的技术演进、产业落地与治理议题。不构成投资建议。</p>
+        <p style="margin-top:14px"><a href="search.html" style="color:#7f9bff">全站搜索 →</a></p>
+      </div>
+      <div>
+        <h4>核心章节</h4>
+        <ul>
+          <li><a href="trends.html">全球趋势</a></li>
+          <li><a href="models.html">模型图谱</a></li>
+          <li><a href="coding.html">AI 编程</a></li>
+          <li><a href="industries.html">行业应用</a></li>
+          <li><a href="timeline.html">时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题</h4>
+        <ul>
+          <li><a href="compute.html">算力与能源</a></li>
+          <li><a href="agents.html">智能体经济</a></li>
+          <li><a href="invest.html">投资与市场</a></li>
+          <li><a href="robotics.html">具身智能</a></li>
+          <li><a href="products.html">AI 产品</a></li>
+          <li><a href="incidents.html">事故档案</a></li>
+          <li><a href="governance.html">治理与合规</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于数据</h4>
+        <ul>
+          <li><a href="sources.html">数据来源</a></li>
+          <li><a href="sources.html#method">口径与说明</a></li>
+          <li><a href="sources.html#formulas">本站推算公式</a></li>
+          <li><a href="changelog.html">更新日志</a></li>
+          <li>数据截至 2026 年 12 月 15 日</li>
+          <li>页面复核 2026 年 12 月 18 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> AI 前沿观察 · 公开资料整理</span>
+      <span>Models · Compute · Agents · Coding · Industries · Governance</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
